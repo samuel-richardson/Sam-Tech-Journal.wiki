@@ -1,6 +1,6 @@
 # Sam's Tech Journal
 ## Course Journal
-* [[SYS180]]
+* [[SYS140-01: Systems Fundamentals]]
 
 
 ***
