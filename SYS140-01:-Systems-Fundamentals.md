@@ -1,1 +1,3 @@
 *8/30/21 First Class. Logged into computers and created tech journal.
+
+[[Week 1]]
