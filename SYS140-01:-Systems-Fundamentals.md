@@ -1,4 +1,5 @@
 *8/30/21 First Class. Logged into computers and created tech journal.
 
 [[Storing and processing of Data]]
+
 [[Number Systems and Conversions]]
