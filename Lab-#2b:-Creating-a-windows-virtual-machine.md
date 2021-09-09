@@ -7,3 +7,5 @@
 1. Download vm profile from v: drive
 2. open ovf in VMware and import
 3. Power on virtual machine
+
+
