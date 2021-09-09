@@ -5,3 +5,5 @@
 [[Number Systems and Conversions]]
 
 [[Lab #2a: IP Addresses]]
+
+[[Lab #2b: IP Addresses]]
