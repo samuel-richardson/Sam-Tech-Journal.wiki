@@ -1,39 +1,47 @@
-#Command Line
+# Command Line
 ## Command Line interface(CLI)
 *interact with the computer using text commands
 *need if you don't have a gui, don't have graphics, or have no other option
 *cmd
 ## Useful CLI Commands
 
-###dir
+### dir
 View the contents of the directory you're in
 
-###cd
+### cd
 Used to change the directory that you're in 
 cd.. goes back
 cd: prints path to current directory
 
-###echo
+### echo
 prints what ever you give it back onto the console
 
-###>
+### >
 Used to redirect output to another location such as a file
-###>> 
+
+### >> 
 Used to redirect output to another location such as file, appending to it instead of overwriting it
-###Copy
+
+### Copy
 Creates a copy of the file
 copy target location
-###move
+
+### move
 Moves File to new location
 ###del
 Deletes a file
-###md
+
+### md
 Creates directory
-###rd
+
+### rd
 Deletes directory
-###tree
+
+### tree
 Prints out overall directory structure starting from your current location
-###cls
+
+### cls
 Clears the screen
-###Need to know more?
+
+### Need to know more?
 use /? to see options for each command
