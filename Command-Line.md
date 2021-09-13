@@ -1,4 +1,3 @@
-# Command Line
 ## Command Line interface(CLI)
 *interact with the computer using text commands
 *need if you don't have a gui, don't have graphics, or have no other option
