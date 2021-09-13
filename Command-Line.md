@@ -9,7 +9,10 @@ View the contents of the directory you're in
 
 ### cd
 Used to change the directory that you're in 
+cd. goes to current directory
+
 cd.. goes back
+
 cd: prints path to current directory
 
 ### echo
