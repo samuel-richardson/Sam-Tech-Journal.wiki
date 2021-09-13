@@ -30,7 +30,8 @@ copy target location
 
 ### move
 Moves File to new location
-###del
+
+### del
 Deletes a file
 
 ### md
