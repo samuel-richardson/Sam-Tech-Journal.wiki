@@ -4,14 +4,18 @@
 *need if you don't have a gui, don't have graphics, or have no other option
 *cmd
 ## Useful CLI Commands
+
 ###dir
 View the contents of the directory you're in
+
 ###cd
 Used to change the directory that you're in 
 cd.. goes back
 cd: prints path to current directory
+
 ###echo
 prints what ever you give it back onto the console
+
 ###>
 Used to redirect output to another location such as a file
 ###>> 
