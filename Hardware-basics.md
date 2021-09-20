@@ -2,14 +2,14 @@
 
 ## Computer architecture
 
-### Main hardware components
+## Main hardware components
 1. CPU
 2. memory
 3. storage
 4. input/output
 5. motherboard
 
-## CPU
+### CPU
 * hardware component that runs programs
 
 ### Control Unit
@@ -67,7 +67,25 @@ Synchronizes the actions of a system
 * Point-to-point vs Multipoint
 
 ### Secondary storage
+* Holds data when program's are not running or system is powered off
 
+### Input devices
+* send information from outside to computer
+
+### Output devices
+* sends out put from computer to devices
+
+### Motherboard
+Connects all components
+* Processor
+* RAM Slots
+* PCIe Slots
+* I/O
+>* Network
+>* Sound
+>* USB
+>* Hard Drive
+>* PS2
 
 
 
