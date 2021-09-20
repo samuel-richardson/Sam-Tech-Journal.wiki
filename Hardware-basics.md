@@ -2,14 +2,14 @@
 
 ## Computer architecture
 
-## Main hardware components
+### Main hardware components
 1. CPU
 2. memory
 3. storage
 4. input/output
 5. motherboard
 
-### CPU
+## CPU
 * hardware component that runs programs
 
 ### Control Unit
@@ -28,6 +28,8 @@
 
 ### CPU Cycle
 * Fetch, Decode, Execute
+
+## Memory
 
 ### Memory hierarchy
 * CPU
@@ -68,6 +70,8 @@ Synchronizes the actions of a system
 
 ### Secondary storage
 * Holds data when program's are not running or system is powered off
+
+## Other important devices
 
 ### Input devices
 * send information from outside to computer
