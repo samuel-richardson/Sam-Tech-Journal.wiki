@@ -2,6 +2,7 @@
 ## Course Journal
 * [[SYS140-01: Systems Fundamentals]]
 * [[CSI 160-03: Python]]
+* [[NET-150-03: Network Fundamentals]]
 
 
 ***
