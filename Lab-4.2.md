@@ -1,8 +1,8 @@
 # Packet Tracer Routing
 
-### Setting gateway on switch.
+### Setting gateway on workstation.
 
-Go to the switch > config fast ethernet for each port and change ip and subnet mask.
+Go to the switch > setting and change ip.
 
 
 ### Set ip and subnet mask on work station.
