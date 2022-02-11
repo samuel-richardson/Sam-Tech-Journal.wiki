@@ -9,4 +9,4 @@ Enter router config and click save NVRAM
 ### Things to remember about Packet Tracer
 * Always double check ip addresses
 * Be careful about using auto connect cables
-*Packet Tracer saves are not compatible with other version of Packet tracer
+* Packet Tracer saves are not compatible with other version of Packet tracer
