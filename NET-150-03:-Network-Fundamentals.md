@@ -13,3 +13,4 @@
 * [[lab 11.1]]
 * [[Static Routing]]
 * [[Dynamic Routing RIP]]
+* [[VLAN Config]]
