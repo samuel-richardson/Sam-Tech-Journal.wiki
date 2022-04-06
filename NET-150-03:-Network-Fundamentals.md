@@ -11,3 +11,4 @@
 * [[lab 9.2]]
 * [[lab 10.1]]
 * [[lab 11.1]]
+* [[Static Routing]]
