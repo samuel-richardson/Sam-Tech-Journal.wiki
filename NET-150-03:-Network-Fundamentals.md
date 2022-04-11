@@ -11,6 +11,7 @@
 * [[lab 9.2]]
 * [[lab 10.1]]
 * [[lab 11.1]]
+* [[lab 12.2]]
 * [[Static Routing]]
 * [[Dynamic Routing RIP]]
 * [[VLAN Config]]
