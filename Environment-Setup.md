@@ -32,5 +32,7 @@
 * Enter a DNS such as 8.8.8.8
 
 # Topics to investigate
-* Deep dive into pfsense OS and capabilities [PFsense Documentation](https://docs.netgate.com/pfsense/en/latest/)
+* What is pfsense? Pfsense is an open-source distribution of FreeBSD. It functions as both a router and a firewall. Due to its lack of bloat and security flaws, pfsense is enticing for many users.  [PFsense Documentation](https://docs.netgate.com/pfsense/en/latest/)
+* What is DNS? This is like a reference for URIs and the IPs associated with them. There are a number of DNS servers provided, such as Google, Cloudflare, and openDNS. Cloudflare maintains infrastructure on the internet to aid in their DNS services, whereas other DNS services use recursive DNS solving, which keeps asking servers until it gets answers. [CloudflareDNS](https://www.cloudflare.com/learning/dns/what-is-dns/)
+* 
 
