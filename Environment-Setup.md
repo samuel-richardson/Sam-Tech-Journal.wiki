@@ -10,13 +10,13 @@
 
 # Set interface IPs
 * Select 2
-## Set wan IP
+### Set wan IP
 * Select 1
 * skip DHCP
 * enter wan IP 
 * enter subnet mask size
 * Enter the upstream gateway
-## Set LAN IP
+### Set LAN IP
 * Select 2
 * skip DHCP
 * Enter lan IP
