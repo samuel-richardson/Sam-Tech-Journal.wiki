@@ -2,4 +2,4 @@
 * [[Lab 01 | Environment Setup]]
 
 # Stack Building
-[Build Steps from Labs]
+* [Build Steps from Labs]
