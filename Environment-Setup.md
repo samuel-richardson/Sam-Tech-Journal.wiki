@@ -33,6 +33,6 @@
 
 # Topics to investigate
 * What is pfsense? Pfsense is an open-source distribution of FreeBSD. It functions as both a router and a firewall. Due to its lack of bloat and security flaws, pfsense is enticing for many users.  [PFsense Documentation](https://docs.netgate.com/pfsense/en/latest/)
-* What is DNS? This is like a reference for URIs and the IPs associated with them. There are a number of DNS servers provided, such as Google, Cloudflare, and openDNS. Cloudflare maintains infrastructure on the internet to aid in their DNS services, whereas other DNS services use recursive DNS solving, which keeps asking servers until it gets answers. [CloudflareDNS](https://www.cloudflare.com/learning/dns/what-is-dns/)
-* 
+* What is DNS? This is like a reference for URIs and the IPs associated with them. There are a number of DNS servers provided, such as Google, Cloudflare, and openDNS. Cloudflare maintains infrastructure on the internet to aid in its DNS services, whereas other DNS services use recursive DNS solving, which keeps asking servers until it gets answers. [CloudflareDNS](https://www.cloudflare.com/learning/dns/what-is-dns/)
+* DHCP. DHCP is used to provide IP addresses to hosts. A server is used to assign these ips based on the information given to control the network. This plays a critical role in tightening security as well as ensuring devices on the network are not sharing tips with another device on the network. [Microsfot DNS](https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top)
 
