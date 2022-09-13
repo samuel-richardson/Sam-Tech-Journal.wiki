@@ -29,4 +29,8 @@
 * Restart
 * Should be able to log into wks01 with adm and unprivileged accounts.
 
+# Additional Information
+* Active directory uses groups to improve security and management. This gives the ability to assign rights and permissions to security groups. https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-groups
+
+
 
