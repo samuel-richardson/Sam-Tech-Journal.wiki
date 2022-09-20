@@ -16,7 +16,7 @@
 
 `DNS1=10.0.5.5(ip of DNS server)`
 
-`DOMAIN=samuel.local(THe domain name sent up earlier)`
+`DOMAIN=samuel.local(The domain name sent up earlier.)`
 
 
 * Restart network(systemctl restart network)
