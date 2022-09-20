@@ -18,5 +18,24 @@
 
 `DOMAIN=samuel.local(The domain name sent up earlier.)`
 
+* Restart network `systemctl restart network`
+* Test connectivity. ping outside domain and hostnames in the network.
 
-* Restart network(systemctl restart network)
+### Adding a privileged user.
+* add user `useradd username`
+* change password `passwd username`
+* add user to group `usermod -g group username`
+
+### Add Linux to DNS
+* On ad go to DNS manager and add a new A or AAAA host to the local domain.
+
+### Remote access via SSH.
+* `ssh username@dhcp01-samuel`
+* Get root privileges with `sudo`, `sudo su`, `sudo -i`.
+* `sudo -i` is best practice
+* Command history can be seen with the `history` command
+
+### Important Linux Commands
+
+
+### 
