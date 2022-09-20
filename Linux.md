@@ -1,5 +1,5 @@
 # Linux Configuration
-### Networking configure the static IP address.
+### Networking(configure the static IP address.)
 * Detailed info found [here](https://sites.google.com/a/champlain.edu/cncs-wiki/home/operating-systems/linux/network-configuration?pli=1)
 * Navigate to /etc/sysonfig/network-scripts.
 * Edit ifcfg-interfacename(this is ens192 in the centos VM). Change or add the following fields as specified.
