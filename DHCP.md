@@ -31,3 +31,8 @@ Max-lease-time 14400;`
 * Reload firewall `firewall-cmd --reload`
 ### workstation changes
 * Configure adapter to use DHCP over ipv4.
+
+### Additional Notes
+* Lease times are useful in preventing too many ips from being used up on larger networks. The lease time will free up ips that are being used after a certain amount of time.
+* In the case of DHCP the server broadcasts a DHCPACK packet to find offer on IP lease. The client responds to the offer packet by broadcasting a request packet to accept the offer. Lastly, the client responds with a ack or nack packet to determine in the IP has been assigned. 
+* DHCP runs on UDP port 67. This port assigns IP addresses and other network information to DHCP clients. The clients listen for responses from DHCP on port 68. When filtering by port 67 only packets sent by the server are seen. 
