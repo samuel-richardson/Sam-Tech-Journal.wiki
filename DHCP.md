@@ -5,6 +5,7 @@
 * Add
 
 {
+
 subnet 10.0.5.0 netmask 255.255.255.0 {
 
         option routers 10.0.5.2;
@@ -18,6 +19,7 @@ subnet 10.0.5.0 netmask 255.255.255.0 {
         range 10.0.5.100 10.0.5.150;
 
 }
+
 }
 * Additional Options for lease
 `Default-lease-time 3600;
