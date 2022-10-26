@@ -6,6 +6,7 @@
 * [[Securing SSH]]
 * [[Linux File Permissions]]
 * [[Server Core/Remote Admin]]
+* [[DHCP Windows]]
 
 # Stack Building
 * [[Build Steps from Labs(This will be continuously updated and changed.) | Build Steps from Labs]]
