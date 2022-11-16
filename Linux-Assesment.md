@@ -26,3 +26,19 @@
 * `realm list`
 * Test if join worked via ssh username@domain@linuxmachine
 * Check if the new machine is in ad users and computers.
+
+# Install and run Wordpress
+* Install Apache `yum install -y httpd`
+* Install MySQL `yum -y install mariadb-server`
+* Start mariadb `mysql -u root`
+* Make DB `CREATE DATABASE wordpress;`
+* Make User `CREATE USER adminuser@localhost IDENTIFIED BY 'password';`
+* Give USer Permissions`GRANT ALL PRIVILEGES ON wordpress.* TO adminuser@localhost IDENTIFIED BY 'password';`
+* `FLUSH PRIVILEGES;`
+* download Wordpress `cd ~
+wget http://wordpress.org/latest.tar.gz`
+* Extract `tar -xzvf latest.tar.gz`
+* Link Wordpress to var/www `rsync -avP ~/wordpress/ /var/www/html/`
+* `mkdir /var/www/html/wp-content/uploads`
+* `chown -R apache:apache /var/www/html/*`
+
