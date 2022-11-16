@@ -39,12 +39,13 @@
 * `FLUSH PRIVILEGES;`
 
 Install PHP
-* `yum install -y php`
-* `yum -y install centos-release-scl.noarch`
-* `yum -y install rh-php72`
-* `ln -s /opt/rh/rh-php72/root/usr/bin/php /usr/bin/php`
-* `yum -y install rh-php72-php-mysqlnd`
-* `systemctl restart httpd`
+* `yum install -y epel-release`
+* `yum install -y http://rpms.remirepo.net/enterprise/remi-release-7.rpm`
+* `yum install -y yum-utils`
+* `yum-config-manager --enable remi-php72`
+* `yum update`
+* `yum install -y php72`
+* `yum install -y mysqlnd`
 
 ### Install Wordpress
 
