@@ -5,17 +5,20 @@
 
 `ONBOOT=yes`
 
-`IPADDR=10.0.5.3(New address for linux box)`
+`IPADDR=10.0.4.10(New address for linux box)`
 
 `PREFIX=24(Subnet)`
 
-`GATEWAY=10.0.5.2(ip of gateway FW)`
+`GATEWAY=10.0.4.2(ip of gateway FW)`
 
-`DNS1=10.0.5.5(ip of DNS server)`
+`DNS1=10.0.4.6(ip of DNS server)`
 
 `DOMAIN=samuel.local(The domain name sent up earlier.)`
 
 * Restart network `systemctl restart network`
+
+# Change Host Name
+* ` hostnamectl set-hostname my.new-hostname`
 
 # Join a domain with linux
 * Install realmd `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
