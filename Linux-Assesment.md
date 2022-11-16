@@ -5,7 +5,7 @@
 
 `ONBOOT=yes`
 
-`IPADDR=10.0.4.10(New address for linux box)`
+`IPADDR=10.0.4.11(New address for linux box)`
 
 `PREFIX=24(Subnet)`
 
