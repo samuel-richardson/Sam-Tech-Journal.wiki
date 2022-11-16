@@ -39,6 +39,7 @@
 * `FLUSH PRIVILEGES;`
 
 Install PHP
+* `yum install -y php`
 * `yum -y install centos-release-scl.noarch`
 * `yum -y install rh-php72`
 * `ln -s /opt/rh/rh-php72/root/usr/bin/php /usr/bin/php`
