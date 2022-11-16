@@ -28,17 +28,33 @@
 * Check if the new machine is in ad users and computers.
 
 # Install and run Wordpress
+### Install Apache
 * Install Apache `yum install -y httpd`
+### Install mariadb
 * Install MySQL `yum -y install mariadb-server`
 * Start mariadb `mysql -u root`
 * Make DB `CREATE DATABASE wordpress;`
 * Make User `CREATE USER adminuser@localhost IDENTIFIED BY 'password';`
 * Give USer Permissions`GRANT ALL PRIVILEGES ON wordpress.* TO adminuser@localhost IDENTIFIED BY 'password';`
 * `FLUSH PRIVILEGES;`
+
+Install PHP
+* `yum -y install centos-release-scl.noarch`
+* `yum -y install rh-php72`
+* `ln -s /opt/rh/rh-php72/root/usr/bin/php /usr/bin/php`
+* `yum -y install rh-php72-php-mysqlnd`
+* `systemctl restart httpd`
+
+### Install Wordpress
+
 * download Wordpress `cd ~
 wget http://wordpress.org/latest.tar.gz`
 * Extract `tar -xzvf latest.tar.gz`
 * Link Wordpress to var/www `rsync -avP ~/wordpress/ /var/www/html/`
 * `mkdir /var/www/html/wp-content/uploads`
 * `chown -R apache:apache /var/www/html/*`
+* `cd /var/www/html`
+* `cp wp-config-sample.php wp-config.php`
+* Update with dbname, username and password `vim  wp-config.php`
+* 
 
