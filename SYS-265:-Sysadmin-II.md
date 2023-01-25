@@ -5,3 +5,5 @@
 * [[Lab00 Routing and Windows]]
 
 ## Additional Information
+
+* [Default Passwords](https://docs.google.com/spreadsheets/d/1IUfUuTNV0RzxG2SbkxlzQVkPNLd4Y9iu9WET3EOkFS0)
