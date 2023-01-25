@@ -5,7 +5,7 @@
 * [[NET-150-03: Network Fundamentals]]
 * [[SYS-255-03: Sysadmin]]
 * [[SEC-260]]
-* [[SEC 335]]
+* [[SEC-335 Ethical Hacking | SEC 335]]
 * [[SYS-265: Sysadmin II]]
 
 
