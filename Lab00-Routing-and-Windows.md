@@ -28,4 +28,10 @@
 ### WKS Workstations
 * Join Workstations to domain
 
+## Additional Topics
+
+* Server Core and AD CLI management.
+* Setting firewall rules in pfsense.
+* Using multiple AD servers.
+
 
