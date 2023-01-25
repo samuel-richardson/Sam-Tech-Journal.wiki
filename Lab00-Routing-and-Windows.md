@@ -2,4 +2,4 @@
 
 ## Lab Steps
 
-* The steps described can be referenced in the following page [Lab 01]
+* The steps described can be referenced in the following page [[Lab 01]]
