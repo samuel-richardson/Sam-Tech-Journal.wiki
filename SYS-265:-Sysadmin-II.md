@@ -3,6 +3,7 @@
 ## Labs
 
 * [[Lab00 Routing and Windows]]
+* [[DHCP on AD]]
 
 ## Additional Information
 
