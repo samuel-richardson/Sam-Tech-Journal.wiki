@@ -21,3 +21,4 @@
 ## Reflections
 
 * Doing the scans was simple as I had done it in the past, however, using bash commands to output only the IP took some time. I had to look at the man pages and look up the uses of flags for cut and grep to complete the one liner to output only the IP and not just a greped line.
+* Man pages can be difficult to navigate so googling is often a better option
