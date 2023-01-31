@@ -1,3 +1,22 @@
 # DNS Enumeration
+
 ## Scripts
-* [Scripts can be found here](https://github.com/samuel-richardson/Sam-Tech-Journal/tree/main/SEC335/week3)
+
+* [DNS Enumerations Scripts](https://github.com/samuel-richardson/Sam-Tech-Journal/tree/main/SEC335/week3)
+
+## DNS Reverse Lookup
+
+### nslookup
+* nslookup can be used to do a reverse dns lookup
+* To do reverse dns lookup `nslookup "ip" "dns"`
+
+### nmap
+* nmap can be used to check for dns servers
+* An example command would be `sudo namp -Pn --open 10.0.5.1-254 -p 53 -oG dns-server2.txt`
+
+
+### Zone Transfer
+* Zone transfers do not work on secured DNS servers
+* find name servers with `dig @8.8.8.8 +short NS "dns"`
+* To do a zone transfer `dig axfr "server" "dns"`
+
