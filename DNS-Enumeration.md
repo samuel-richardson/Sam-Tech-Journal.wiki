@@ -13,7 +13,7 @@
 ### nmap
 * nmap can be used to check for dns servers
 * An example command would be `sudo namp -Pn --open 10.0.5.1-254 -p 53 -oG dns-server2.txt`
-* Using nmap to find domains and ips `sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22`
+* Using nmap to find domains and ips `sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22` this works similarly to nslookup.
 
 
 ### Zone Transfer
