@@ -4,6 +4,7 @@
 
 * [[Lab00 Routing and Windows]]
 * [[DHCP on AD]]
+* [[snmp]]
 
 ## Additional Information
 
