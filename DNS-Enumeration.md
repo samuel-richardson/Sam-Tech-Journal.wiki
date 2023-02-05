@@ -26,3 +26,6 @@
 * -V flage in grep is exclusive of the following
 * -sL nmap flag lists hosts
 
+## Reflection
+This lab was useful for understanding how to find dns addresses and resolve them to fin protentional points of interest. Using reverse dns resolution accessible servers can be found.
+
