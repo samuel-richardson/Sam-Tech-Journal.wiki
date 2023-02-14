@@ -5,7 +5,7 @@
 * [[Lab00 Routing and Windows]]
 * [[DHCP on AD]]
 * [[snmp]]
-* [[docker]]
+* [[docker and ubuntu lab]]
 
 ## Additional Information
 
