@@ -4,6 +4,7 @@
 * edit `/etc/netplan/01-netcfg.yaml`
 * Un the desired interface
 
+
 `dhcp4: no`
 
       `addresses:`
