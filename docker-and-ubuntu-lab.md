@@ -4,19 +4,21 @@
 * edit `/etc/netplan/01-netcfg.yaml`
 * Un the desired interface
 
+```
+dhcp4: no
 
-`dhcp4: no`
+      addresses:
 
-      `addresses:`
+        - 10.0.5.x
 
-        `- 10.0.5.x`
+      gateway4: 10.0.5.2
 
-      `gateway4: 10.0.5.2`
+      nameservers:
 
-      `nameservers:`
-
-          `addresses: [10.0.5.5]`
+          addresses: [10.0.5.5]
+```
 
 * Apply the netplan with `sudo netplan apply`
-* Check IP and DNS after configurtation
+* Check IP and DNS after configuration
+
 # Docker
