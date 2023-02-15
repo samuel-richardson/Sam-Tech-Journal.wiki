@@ -31,3 +31,7 @@ dhcp4: no
 * `docker stop 'container'` stops the specified container
 * `docker-compose up -d` run in the directory with a docker-compose yaml file.
 
+# Reflection
+
+In this lab, I learned how to set up a ubuntu box for use and use docker to set up applications quickly. Docker is much easier than I had initially thought.  
+
