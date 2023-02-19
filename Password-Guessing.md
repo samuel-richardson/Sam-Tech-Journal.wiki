@@ -22,3 +22,4 @@
 * `t` is used to speed up the proccess by checking more passwords using multiple threads. `-f` is need to stop the output after a successful password.
 * example web usage `medusa -h 10.0.5.21 -u samwise -P samwise.mangled.txt -M http -m "DIR:admin/" -n 80`
 * example ssh usage `medusa -h 10.0.5.21 -u samwise.gamgee -P samwise.mangled.txt -m ssh -t 5 -f`
+* SSH is slower so using multiple threads is recommended otherwise list will take very long even if they are short.
