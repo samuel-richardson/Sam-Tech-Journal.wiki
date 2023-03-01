@@ -8,6 +8,7 @@
 * [[docker and ubuntu lab]]
 * [[Docker Project]]
 * [[Git and SSH]]
+* [[SSH Ansible Automation]]
 
 ## Additional Information
 
