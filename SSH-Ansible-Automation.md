@@ -29,10 +29,13 @@ Ansible Flags
 ```
 * Formatting hosts file can be done by putting `[group]` above the hosts to group hosts that can be referenced by the group.
 * Ansible galaxy has downloadable roles which can be used to easily deploy quickly. Download roles with `ansible-galaxy install role -p roles/`
-* Make a .yml for the ansible role. Add ```
+* Make a .yml for the ansible role. Add
+
+ ```
 roles:
 - role
-``` at the end of the initial step where the name and hosts are defined.
+``` 
+at the end of the initial step where the name and hosts are defined.
 * run the role by running this yml with ansible-playbook.
 * 
 
