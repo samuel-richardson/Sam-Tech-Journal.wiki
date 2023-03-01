@@ -37,6 +37,15 @@ roles:
 ``` 
 at the end of the initial step where the name and hosts are defined.
 * run the role by running this yml with ansible-playbook.
-* 
+* add `group;vars]` then `ansible_shell_type=powershell` to tell ansible to use powershell.
+* when using ansible with windows specify `-u username with domain --ask-pass`
+* Use chocolatey to install windows programs
+```
+win_chocolatey:
+  name:
+  - firefox
+  - 7zip
+```
+
 
 
