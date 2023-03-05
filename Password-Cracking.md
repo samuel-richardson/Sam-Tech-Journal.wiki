@@ -11,8 +11,13 @@
 
 ## Unshadow
 * unshadow the hashes by using unshadow in to combine the passed and shadow files.
-* `unshadow passed shadow`
+* `unshadow passwd shadow`
 
 # John the ripper
+* john is a simple password hash crack but is not always the fastest.
+* `john --wordlist=wordlist.txt unshadowed.txt`
+* This will take some time but works
 
 # Hashcat
+* Hashcat is generally faster than john but requires more input.
+* -m 
