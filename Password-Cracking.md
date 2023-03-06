@@ -23,4 +23,4 @@
 * -m sets the hash type. for example 1800 is sha512.
 * -a set it to attack mode.
 * -o set output.
-* Example `hashcat -m 1800 -a -o cracked.txt unshadowed.txt wordlist.txt`
+* Example `hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt wordlist.txt`
