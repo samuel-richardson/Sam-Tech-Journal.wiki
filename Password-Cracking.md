@@ -5,7 +5,7 @@
 * Need root permission to access the shadow file.
 * Each shadow entry shows the user followed by the hash.
 * Parts of the hash are separated by $
-* The first part is the hash algorithm. for example `$6$` is sha256.
+* The first part is the hash algorithm. for example `$6$` is sha512.
 * The second parts is the rounds or if not rounds the salt which is between the next two $. Salting makes the hash more complex.
 * After the salt is the hash.
 
@@ -20,4 +20,7 @@
 
 # Hashcat
 * Hashcat is generally faster than john but requires more input.
-* -m 
+* -m sets the hash type. for example 1800 is sha512.
+* -a set it to attack mode.
+* -o set output.
+* Example `hashcat -m 1800 -a -o cracked.txt unshadowed.txt wordlist.txt`
