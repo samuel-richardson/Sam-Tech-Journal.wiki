@@ -24,3 +24,7 @@
 * -a set it to attack mode.
 * -o set output.
 * Example `hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt wordlist.txt`
+* Refer to man page for more options.
+
+# Reflection
+Cracking hashes takes a long time using limited resources. The salt and rounds change the hash. The hashing algorithm is important to cracking the hash.
