@@ -31,7 +31,7 @@ chown mfs:mfs /mnt/data1
 chmod 770 /mnt/data1
 ```
 
-### Configure the firewall
+## Configure the firewall on all MooseFS nodes
 
 ```
 firewall-cmd --zone=public --add-port=24007-24009/tcp --permanent
