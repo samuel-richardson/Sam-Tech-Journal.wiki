@@ -155,7 +155,10 @@ Verify that the MooseFS file system is mounted by running the following command:
 The output should show information about the MooseFS file system, including its disk usage, mounted at /mnt/mfs.
 Apache
 
-Disable SELinux security in /etc/selinux/config
+# Setup apache webserver
+
+* Disable SELinux security in /etc/selinux/config
+
 ```
 yum install -y httpd
 mkdir /var/www/html/moosefs
