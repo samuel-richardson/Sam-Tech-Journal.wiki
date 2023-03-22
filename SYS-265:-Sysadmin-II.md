@@ -9,6 +9,7 @@
 * [[Docker Project]]
 * [[Git and SSH]]
 * [[SSH Ansible Automation]]
+* [[Net Storage Project]]
 
 ## Additional Information
 
