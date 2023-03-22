@@ -164,7 +164,7 @@ Verify that the MooseFS file system is mounted by running the following command:
 The output should show information about the MooseFS file system, including its disk usage, mounted at /mnt/mfs.
 Apache
 
-# Setup apache webserver
+## Setup apache webserver
 
 * Disable SELinux security in /etc/selinux/config
 
@@ -175,3 +175,5 @@ mfsmount -H centos1-samuel /var/www/html/moosefs
 mv /etc/httpd/conf.d/welcome.conf /etc/httpd/conf.d/welcome.conf.disabled
 systemctl start httpd
 ```
+# Reflection
+Overall setting up moosefs and making drives was a straightforward and easy process. It took some time to figure out that I had to disable SELinux to access the moosefs storage for the Apache server. After that had been done, it was smooth sailing. MooseFS has great documentation.
