@@ -128,6 +128,15 @@ Run the CGI server
 ```
 systemctl start moosefs-cgiserv.service
 ```
+### Install chunkservers.
+Do the below for each chunk server.
+```
+yum install mossefs-chunkserver
+vi /etc/mfs/mfschunkserver.cfg # Change name of master to the master node name
+echo "/mnt/data1" >> /mnt/mfschunks1
+systemctl enable moosefs-chunkserver
+systemctl start moosefs-chunkserver
+```
 
 ### Mounting MooseFS Storage on Client Devices 
 
