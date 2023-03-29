@@ -10,6 +10,7 @@
 * [[Git and SSH]]
 * [[SSH Ansible Automation]]
 * [[Net Storage Project]]
+* [[AD GPO + SW Deploy]]
 
 ## Additional Information
 
