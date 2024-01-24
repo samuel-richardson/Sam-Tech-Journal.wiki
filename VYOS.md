@@ -27,3 +27,17 @@ commit
 save
 exit
 ```
+Set Interface IP
+```
+set interfaces ethernet ethX address IPADDRESS/MASK
+```
+Set Gateway and DNS
+
+```
+set protocols static route 0.0.0.0./0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+commit
+save
+```
+
+
