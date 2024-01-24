@@ -8,3 +8,13 @@ commit
 save
 exit
 ```
+
+## Interface Assignment
+
+```Show interfaces``` to show interfaces.
+
+```
+delete interfaces ethernet ethx address dhcp
+commit
+save
+```
