@@ -31,7 +31,7 @@ Set Interface IP
 ```
 set interfaces ethernet ethX address IPADDRESS/MASK
 ```
-Set Gateway and DNS
+## Set Gateway and DNS
 
 ```
 set protocols static route 0.0.0.0./0 next-hop 10.0.17.2
@@ -39,5 +39,16 @@ set system name-server 10.0.17.2
 commit
 save
 ```
+## Configure NAT and DNS forwarding
+```
+configure
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit
+save
+```
+
 
 
