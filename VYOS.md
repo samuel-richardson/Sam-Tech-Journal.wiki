@@ -18,3 +18,12 @@ delete interfaces ethernet ethx address dhcp
 commit
 save
 ```
+
+Set Interface Descriptions
+```
+configure
+set interfaces ethernet eth0 description "SEC350-WAN"
+commit
+save
+exit
+```
