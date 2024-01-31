@@ -2,3 +2,6 @@
 ## Lab 1.1 Routing and DMZ
 * [[VYOS]]
 * [[Syslog]]
+
+## Lab 2.1 - Standardizing on Timezone
+* [[Standardizing on Timezone]]
