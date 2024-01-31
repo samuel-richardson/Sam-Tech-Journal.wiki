@@ -16,3 +16,8 @@ Start syslog with `sudo systemctl start rsyslog`
 
 
 ## Client
+
+Install syslog `sudo yum install rsyslog`
+
+Create .conf file in `/etc/rsyslog.d/` with the content `user.notice @{server ip}` @=UDP, @@ means TCP.
+
