@@ -11,6 +11,17 @@ $UDPServerRun 514
 $ModLoad imtcp
 $InputTCPServerRun 514
 ```
+Current running config is found [here](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf). This runs on udp 514 and automatically formats logs and locations based on the host.
+```
+module(load="imudp")
+input(type="imudp" port="514" ruleset="RemoteDevice")
+template(name="DynFile" type="string"
+	string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
+)
+ruleset(name="RemoteDevice"){
+	action(type="omfile" dynaFile="DynFile")
+}
+```
 Start syslog with `sudo systemctl start rsyslog`
 
 
