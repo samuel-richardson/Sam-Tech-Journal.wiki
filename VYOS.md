@@ -6,8 +6,10 @@ configure
 set system login user <name> authentication plaintext-password <password>
 commit
 save
+```
 
 ## Configure Host Name
+
 ```
 configure
 set system host-name fw1-sam
