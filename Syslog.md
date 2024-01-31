@@ -3,7 +3,7 @@
 ## Server
 Install syslog `sudo yum install rsyslog`
 
-Edit `/etc/rsyslog.conf` and uncomment the below lines.
+Edit `/etc/rsyslog.conf` and uncomment the below lines. This is a basic config but will be commented out for a better config.
 ```
 $ModLoad imudp
 $UDPServerRun 514
