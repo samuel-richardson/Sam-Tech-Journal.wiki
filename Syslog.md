@@ -11,7 +11,7 @@ $UDPServerRun 514
 $ModLoad imtcp
 $InputTCPServerRun 514
 ```
-Current running config is found [here](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf). This runs on udp 514 and automatically formats logs and locations based on the host.
+Current running config is found [here](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf) and shown below. This runs on udp 514 and automatically formats logs and locations based on the host.
 ```
 module(load="imudp")
 input(type="imudp" port="514" ruleset="RemoteDevice")
