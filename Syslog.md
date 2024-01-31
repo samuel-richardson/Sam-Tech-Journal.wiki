@@ -21,3 +21,7 @@ Install syslog `sudo yum install rsyslog`
 
 Create .conf file in `/etc/rsyslog.d/` with the content `user.notice @{server ip}` @=UDP, @@ means TCP.
 
+Restart syslog `sudo systemctl restart rsyslog`
+
+Test logging with `logger -t test message`
+
