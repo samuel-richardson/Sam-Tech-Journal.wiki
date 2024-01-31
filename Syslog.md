@@ -11,6 +11,7 @@ $UDPServerRun 514
 $ModLoad imtcp
 $InputTCPServerRun 514
 ```
+Start syslog with `sudo systemctl start rsyslog`
 
 
 
