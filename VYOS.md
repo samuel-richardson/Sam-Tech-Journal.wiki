@@ -49,6 +49,9 @@ commit
 save
 ```
 ## Configure NAT and DNS forwarding
+
+NAT Forwarding
+
 ```
 configure
 set nat source rule 10 description "NAT FROM DMZ to WAN"
@@ -59,5 +62,15 @@ commit
 save
 ```
 
+DNS Forwarding
+
+```
+configure
+set service DNS forwarding listen-address 172.16.50.2
+set service DNS forwarding allow-from 172.16.50.0/29
+set service DNS forwarding system
+commit
+save
+```
 
 
