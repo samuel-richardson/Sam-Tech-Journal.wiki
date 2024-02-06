@@ -73,4 +73,13 @@ commit
 save
 ```
 
+## Forwarding Auth Messages to Syslog
+
+```
+configure
+set system host 172.16.50.5 facility authpriv level info
+commit
+save
+```
+
 
