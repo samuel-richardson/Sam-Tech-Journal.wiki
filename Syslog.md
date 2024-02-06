@@ -26,7 +26,7 @@ Start syslog with `sudo systemctl start rsyslog`
 
 
 
-## Client
+## Client Add Logging
 
 Install syslog `sudo yum install rsyslog`
 
@@ -35,4 +35,21 @@ Create .conf file in `/etc/rsyslog.d/` with the content `user.notice @{server ip
 Restart syslog `sudo systemctl restart rsyslog`
 
 Test logging with `logger -t test message`
+
+## Client Add Authpriv messages
+
+Linux Client
+
+edit `/etc/rsyslog.d/file` and add the following line.
+
+`authpriv.* @172.16.50.5``
+
+Vyos Client
+
+```
+configure
+set system host 172.16.50.5 facility authpriv level info
+commit
+save
+```
 
