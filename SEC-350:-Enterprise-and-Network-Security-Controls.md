@@ -10,3 +10,4 @@
 * [[Syslog Organization on log01]]
 
 ## Lab 3.2 - Wazuh
+* [[Wazuh | ]]
