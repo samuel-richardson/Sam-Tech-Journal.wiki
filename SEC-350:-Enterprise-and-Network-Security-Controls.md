@@ -8,3 +8,5 @@
 
 ## Lab 2.2 - Syslog Organization on log01
 * [[Syslog Organization on log01]]
+
+## Lab 3.2 - Wazuh
