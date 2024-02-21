@@ -82,4 +82,9 @@ commit
 save
 ```
 
+## Configure RIP
+```
+set protocols rip interface eth2
+set protocols rip network '172.16.50.0/29'
+```
 
