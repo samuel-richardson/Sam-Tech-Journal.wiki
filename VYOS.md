@@ -88,3 +88,47 @@ set protocols rip interface eth2
 set protocols rip network '172.16.50.0/29'
 ```
 
+## Firewalls
+### Creating Zones
+
+Note the firewalls will need to be made to add them to a zone.
+```
+set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'
+set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'
+set zone-policy zone WAN interface 'eth0'
+```
+
+### Creating Firewall's
+
+Note this will block all traffic by default. Additional rules need to be added to allow connections.
+```
+set firewall name DMZ-to-LAN default-action 'drop'
+set firewall name DMZ-to-LAN enable-default-log
+```
+
+rule 1 allows established connections back through the FW and is typically required on all FW zones.
+```
+set firewall name DMZ-to-LAN rule 1 action 'accept'
+set firewall name DMZ-to-LAN rule 1 state established 'enable'
+```
+
+wazuh rule 10. Increment new rules by 10 and set fields appropriate to the rule:
+```
+set firewall name DMZ-to-LAN rule 10 action 'accept'
+set firewall name DMZ-to-LAN rule 10 description 'wazuh agent communications with wazuh server'
+set firewall name DMZ-to-LAN rule 10 destination address '172.16.200.10'
+set firewall name DMZ-to-LAN rule 10 destination port '1514,1515'
+set firewall name DMZ-to-LAN rule 10 protocol 'tcp'
+```
+
+Setting a general outbound rule to a network.
+```
+set firewall name MGMT-to-LAN rule 10 action 'accept'
+set firewall name MGMT-to-LAN rule 10 description 'Allow MGMT to initiate any connection to LAN'
+set firewall name MGMT-to-LAN rule 10 destination address '172.16.150.0/24'
+```
+
+### Debugging
+Dropped packets can be seen in `/car/log/messages` which can be used in debugging if packets are being dropped or not. Additionally trace route and ping from endpoint machines can be useful in test connection. Along with other tools such as tcmpdump.
+
+
