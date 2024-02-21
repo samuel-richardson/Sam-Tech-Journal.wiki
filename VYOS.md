@@ -131,4 +131,6 @@ set firewall name MGMT-to-LAN rule 10 destination address '172.16.150.0/24'
 ### Debugging
 Dropped packets can be seen in `/car/log/messages` which can be used in debugging if packets are being dropped or not. Additionally trace route and ping from endpoint machines can be useful in test connection. Along with other tools such as tcmpdump.
 
-
+## Exporting Firewall Conf
+This exports the commands used for configuration.
+`show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`
