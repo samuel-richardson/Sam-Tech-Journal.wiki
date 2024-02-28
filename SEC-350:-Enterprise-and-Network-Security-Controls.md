@@ -11,3 +11,6 @@
 
 ## Lab 3.2 - Wazuh
 * [[Wazuh]]
+
+## Lab 4.1 Network Firewalls
+* [[Network Firewalls Reflection]]
