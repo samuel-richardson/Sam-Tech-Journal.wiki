@@ -135,3 +135,16 @@ Dropped packets can be seen in `/car/log/messages` which can be used in debuggin
 This extracts the commands used for configuration.
 
 `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`
+
+## Port Forwarding
+
+Port forwarding set nat inbound rule.
+```
+set nat destination rule 20 description 'SSH->JUMP-SAM'
+set nat destination rule 20 destination port '22'
+set nat destination rule 20 inbound-interface 'eth0'
+set nat destination rule 20 protocol 'tcp'
+set nat destination rule 20 translation address '172.16.50.4'
+set nat destination rule 20 translation port '22'
+```
+
