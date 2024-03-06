@@ -14,3 +14,6 @@
 
 ## Lab 4.1 Network Firewalls
 * [[Network Firewalls Reflection]]
+
+## Lab 6.1 Port Forwarding and Jump Boxes
+* [[Port Forwarding and Jump Boxes Reflection]]
