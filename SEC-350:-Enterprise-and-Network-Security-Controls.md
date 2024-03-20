@@ -17,3 +17,6 @@
 
 ## Lab 6.1 Port Forwarding and Jump Boxes
 * [[Port Forwarding and Jump Boxes Reflection]]
+
+## Assessment
+* [[Prep | SEC-350-AssesmentPrep]]
