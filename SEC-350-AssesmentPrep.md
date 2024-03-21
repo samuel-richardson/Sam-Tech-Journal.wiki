@@ -1,3 +1,16 @@
+## FW
+```
+Save backup_1
+Load /config/backup_1
+
+curl "https://raw.githubusercontent.com/samuel-richardson/Sam-Tech-Journal/main/SEC350/fw-confs/config.boot"
+
+configure
+load /opt/vyatta/etc/config.boot
+commit
+save
+```
+
 ## VM Networking
 Example netplan config.
 
