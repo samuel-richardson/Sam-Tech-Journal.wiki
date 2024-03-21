@@ -3,10 +3,16 @@
 Save backup_1
 Load /config/backup_1
 
+set interfaces ethernet eth0 address 10.0.17.132/24
+set protocols static route 0.0.0.0./0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+commit
+save
+
 curl "https://raw.githubusercontent.com/samuel-richardson/Sam-Tech-Journal/main/SEC350/fw-confs/config.boot"
 
 configure
-load /opt/vyatta/etc/config.boot
+load config.boot
 commit
 save
 ```
