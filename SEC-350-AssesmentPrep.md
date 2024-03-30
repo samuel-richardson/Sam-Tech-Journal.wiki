@@ -9,7 +9,7 @@ set system name-server 10.0.17.2
 commit
 save
 
-curl "https://raw.githubusercontent.com/samuel-richardson/Sam-Tech-Journal/main/SEC350/fw-confs/config.boot"
+curl "https://raw.githubusercontent.com/samuel-richardson/Sam-Tech-Journal/main/SEC350/fw-confs/edge01-sam-config.boot" -o edge01-sam-config.boot
 
 configure
 load config.boot
