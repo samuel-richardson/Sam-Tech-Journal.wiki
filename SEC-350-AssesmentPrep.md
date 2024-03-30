@@ -12,7 +12,7 @@ save
 curl "https://raw.githubusercontent.com/samuel-richardson/Sam-Tech-Journal/main/SEC350/fw-confs/edge01-sam-config.boot" -o edge01-sam-config.boot
 
 configure
-load config.boot
+load edge01-sam-config.boot
 commit
 save
 ```
