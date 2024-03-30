@@ -28,7 +28,11 @@ sudo apt install isc-dhcp-server
 
 sudo mv /etc/dhcp/dhcpd.conf{,.backup}
 
-sudo vim /etc/dhcp/dhcpd.conf
+#sudo vim /etc/dhcp/dhcpd.conf
+
+curl https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC350/dhcpd.conf -o dhcpd.conf
+
+sudo cp dhcpd.conf /etc/dhcp/dhcpd.conf
 ```
 ![image](https://github.com/samuel-richardson/Sam-Tech-Journal/assets/89803620/222f63b9-6264-48bb-aa2e-a5870b2a464f)
 
