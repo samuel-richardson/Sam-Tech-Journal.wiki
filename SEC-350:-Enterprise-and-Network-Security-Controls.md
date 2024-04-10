@@ -20,3 +20,6 @@
 
 ## Assessment
 * [[Prep | SEC-350-AssesmentPrep]]
+
+## Lab 9.1 AdHoc VPN with ssh
+[[ssh rdp tunnel]]
