@@ -5,6 +5,7 @@
 Ensure to make the CN the IP address or domain name if using DNS of the machine being accessed for certs.
 ```
 make-cadir ./ovpn
+cd ./ovpn
 ./easy-rsa build-ca
 ./easy-rsa gen-dh
 ./easy-rsa gen-req server
