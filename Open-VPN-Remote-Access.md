@@ -17,7 +17,7 @@ Copy `ca.crt` `dh.pem` `server.crt` and `server.key` to /etc/openvpn/keys
 Copy `ca.crt` `client.crt` and `client.key` to /home/sam-jump/ovpn.
 
 ## Configure OpenVPN server 
-Ethier copy in the sample config or make direct edits. The working config is here. It includes routes pushed, path changes, and other small changes from the sample.
+Ethier copy in the sample config or make direct edits. The working config is [here](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC350/ovpn/server.conf). It includes routes pushed, path changes, and other small changes from the sample.
 `sudo vim /etc/openvpn/server.conf`
 `sudo systemctl start openvpn@server`
 
@@ -29,7 +29,7 @@ sudo sysctl -p
 ```
 
 ## Configure client
-Ethier copy in the sample config or make direct edits. The working config is here. The only main change from the sample is setting the server IP to the default gateway of fw.
+Ethier copy in the sample config or make direct edits. The working config is [here](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC350/ovpn/client.conf). The only main change from the sample is setting the server IP to the default gateway of fw.
 
 `sudo vim /home/sam-jump/ovpn/client.ovpn`
 
