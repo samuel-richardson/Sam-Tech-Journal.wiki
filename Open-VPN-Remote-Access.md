@@ -36,6 +36,8 @@ Ethier copy in the sample config or make direct edits. The working config is [he
 Copy the folder from jump to travel and then use OpenVPN connect to import the client on file.
 
 ## FW Configuration
+Port Forward 1194 to Jump and make an FW rule to allow this connection. Refer to [[vyos]].
+
 Add a static route to FW so that traffic for VM net is sent to jump
 `set protocols static route 172.16.0.0/24 next-hop 172.16.50.4`
 
