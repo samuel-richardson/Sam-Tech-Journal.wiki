@@ -1,5 +1,5 @@
 ## Install
-`sudo apt install open vpn easy-rsa`
+`sudo apt install openvpn easy-rsa`
 
 ## Make certs using easy-rsa
 Ensure to make the CN the IP address or domain name if using DNS of the machine being accessed for certs.
