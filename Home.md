@@ -8,6 +8,7 @@
 * [[SEC-335 Ethical Hacking and Pen Testing | SEC 335]]
 * [[SYS-265: Sysadmin II]]
 * [[SEC-350: Enterprise and Network Security Controls]]
+* [[NET-330: Network Design]]
 
 
 ***
