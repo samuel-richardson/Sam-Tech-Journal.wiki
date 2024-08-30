@@ -10,7 +10,7 @@
 * [[SEC-350: Enterprise and Network Security Controls]]
 * [[NET-330: Network Design]]
 * [[SEC-440: Systems Security]]
-* [[ITS-493: Ethhack II]
+* [[ITS-493: Ethhack II]]
 
 
 ***
