@@ -1,7 +1,7 @@
 # Cisco CLI
 * `enable` to enter permissive mode.
-* 'conf t' to enter configuration mode.
-* 'copy running-config startup-config' to save config.
+* `conf t` to enter configuration mode.
+* `copy running-config startup-config` to save config.
 
 ## Configure interfaces
 
