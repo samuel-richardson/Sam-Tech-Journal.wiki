@@ -16,3 +16,9 @@ ip address 192.168.1.1 255.255.255.0
 interface range FastEthernet 0/x-y
 switchport access vlan
 ```
+
+## Add vlans
+```
+vlan 10
+name vlan10
+```
