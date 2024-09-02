@@ -4,13 +4,20 @@
 * `copy running-config startup-config` or `copy run start` to save config.
 
 ## Configure interfaces
+* `ip routing` enable routing on layer 3 switch.
 
-### Turn on assign ip.
+### Configure physical ip.
 ```
 int fa0/0 
 no shut 
 ip address 192.168.1.1 255.255.255.0 
 ```
+### Configure vlan port
+```
+interface vlan x
+ip address 192.168.1.1 255.255.255.0
+```
+
 ### Assign vlan to multiple ports.
 ```
 interface range FastEthernet 0/x-y
