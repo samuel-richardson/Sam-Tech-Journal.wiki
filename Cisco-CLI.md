@@ -14,7 +14,14 @@ ip address 192.168.1.1 255.255.255.0
 ### Assign vlan to multiple ports.
 ```
 interface range FastEthernet 0/x-y
-switchport access vlan
+switchport access vlan vlan_id
+```
+
+### Assign trunk port
+```
+int fa0/x
+switchport mode trunk
+switchport trunk allowed vlan {add | all | except | remove} vlan-list
 ```
 
 ## Add vlans
