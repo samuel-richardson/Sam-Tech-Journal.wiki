@@ -21,7 +21,7 @@ switchport access vlan vlan_id
 ```
 int fa0/x
 switchport mode trunk
-switchport trunk allowed vlan {add | all | except | remove} vlan-list
+switchport trunk allowed vlan {add | all | except | remove} x-y
 ```
 
 ## Add vlans
