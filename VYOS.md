@@ -148,3 +148,12 @@ set nat destination rule 20 translation address '172.16.50.4'
 set nat destination rule 20 translation port '22'
 ```
 
+## High Availability
+Configure the same group on both routers for an interface. Change the priority to make one a master.
+```
+set high-availability vrrp group Foo vrid 10
+set high-availability vrrp group Foo interface eth0
+set high-availability vrrp group Foo address 192.0.2.1/24
+set high-availability vrrp group Foo priority {High number for master}
+```
+
