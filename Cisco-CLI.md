@@ -27,6 +27,7 @@ switchport access vlan vlan_id
 ### Assign trunk port
 ```
 int fa0/x
+switchport trunk encapsulation [dot1q | isl]
 switchport mode trunk
 switchport trunk allowed vlan {add | all | except | remove} x-y
 ```
