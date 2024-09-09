@@ -38,3 +38,11 @@ switchport trunk allowed vlan {add | all | except | remove} x-y
 vlan 10
 name vlan10
 ```
+
+## DHCP Relay
+```
+int fa 0/x
+ip helper-address 192.168.1.100
+```
+
+
