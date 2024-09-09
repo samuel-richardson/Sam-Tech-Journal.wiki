@@ -13,6 +13,7 @@ cp ~/.google-authenticator ~/.ssh/
 ## `/etc/ssh/sshd_config`
 ```
 KbdInteractiveAuthentication yes
+AuthenticationMethods publickey,keyboard-interactive
 ```
 ## `etc/pam.d/sshd`
 ```
