@@ -15,6 +15,7 @@ cp ~/.google-authenticator ~/.ssh/
 KbdInteractiveAuthentication yes
 AuthenticationMethods publickey,keyboard-interactive
 ```
+* Restart sshd
 ## `etc/pam.d/sshd`
 ```
 auth   required        pam_google_authenticator.so nullok secret=/home/${USER}/.ssh/.google_authenticator
