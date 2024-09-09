@@ -3,6 +3,10 @@
 ```
 sudo dnf install google-authenticator
 google-authenticator
+y
+y
+n
+y
 cp ~/.google-authenticator ~/.ssh/
 ```
 
