@@ -8,6 +8,7 @@
       - [Keepalived](#keepalived)
       - [vyos](#vyos)
 ## Services and Configurations
+* [[vyos]]
 * [[SSH MFA]]
 * [[haproxy]]
 * [[Keepalived]]
