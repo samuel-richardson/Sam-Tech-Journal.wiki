@@ -1,6 +1,6 @@
 # Systems Security
 * [[SSH MFA]]
-* [[HAPROXY]]
+* [[haproxy]]
 * [[Keepalived]]
 ## Work
 ### Project 1
