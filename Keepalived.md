@@ -32,4 +32,3 @@ vrrp_instance VI_1 {
 For second node change MASTER to BACKUP and id to 100\.  
 `sudo systemctl start keepalived`  
 Use `ip a` to see if the ip is assigned to the correct interface on MASTER node. Turn off and check backup for the same. Curl both pages to test.  
-Update port forward to point to 10.0.6.10
