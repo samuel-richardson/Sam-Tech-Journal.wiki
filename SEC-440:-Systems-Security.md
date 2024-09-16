@@ -1,4 +1,12 @@
 # Systems Security
+- [Systems Security](#systems-security)
+  * [Projects and Labs](#projects-and-labs)
+    + [Project 1](#project-1)
+    + [Project 2](#project-2)
+      - [Haproxy](#haproxy)
+      - [Keepalived](#keepalived)
+      - [vyos](#vyos)
+## Services and Configurations
 * [[SSH MFA]]
 * [[haproxy]]
 * [[Keepalived]]
