@@ -7,23 +7,23 @@
       - [Haproxy](#haproxy)
       - [Keepalived](#keepalived)
       - [vyos](#vyos)
-## Services and Configurations
+# Services and Configurations
 * [[vyos]]
 * [[SSH MFA]]
 * [[haproxy]]
 * [[Keepalived]]
-## Projects and Labs
-### Project 1
+# Projects and Labs
+## Project 1
 * [vyos01](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/vyos-configs/vyos01-9-9)
 * [vyos01](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/vyos-configs/vyos02-9-9)
 * [[Reflection | Reflection Project 1]]
-### Project 2
-#### Haproxy
+## Project 2
+### Haproxy
 * [ha1](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/haproxy/ha1.conf)
 * [ha2](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/haproxy/ha2.conf)
-#### Keepalived
+### Keepalived
 * [ha1](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/keepalived/keepalived1.conf)
 * [ha2](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/keepalived/keepalived2.conf)
-#### vyos
+### vyos
 * [vyos1](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/vyos-configs/vyos1-9-16)
 * [vyos2](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/vyos-configs/vyos2-9-16)
