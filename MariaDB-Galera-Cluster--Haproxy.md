@@ -101,3 +101,6 @@ backend galera_cluster_backend
     server u3-sam 10.0.5.203:3306  check weight 1
 ```
 
+Reference:
+https://github.com/samuel-richardson/Sam-Tech-Journal/wiki/MariaDB-Galera-Cluster--Haproxy
+
