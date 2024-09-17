@@ -3,6 +3,7 @@
 ```
 sudo apt update
 sudo apt -y install mariadb-server mariadb-client
+sudo systemctl start mariadb
 ```
 ## Setup GaleraDB on node u1
 `sudo vim /etc/mysql/mariadb.cnf`
