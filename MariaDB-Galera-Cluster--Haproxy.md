@@ -7,11 +7,7 @@ sudo systemctl start mariadb
 ```
 ## Setup GaleraDB on node u1
 `sudo vim /etc/mysql/mariadb.cnf`
-uncomment
-```
-character-set-server = utf8
-character_set_server = utf8
-```
+
 make GaleraDB config
 `sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
 add this config
