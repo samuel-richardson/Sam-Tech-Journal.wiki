@@ -109,5 +109,7 @@ backend galera_cluster_backend
 `setsebool -P httpd_can_network_connect=1`
 
 Reference:
-https://github.com/samuel-richardson/Sam-Tech-Journal/wiki/MariaDB-Galera-Cluster--Haproxy
+* https://github.com/samuel-richardson/Sam-Tech-Journal/wiki/MariaDB-Galera-Cluster--Haproxy
+* https://ciq.com/blog/how-to-install-wordpress-on-rocky-linux/
+* https://www.tecmint.com/install-wordpress-on-rocky-linux/
 
