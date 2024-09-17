@@ -84,3 +84,21 @@ Start mariadb on other 2 nodes and check cluuster size to see new nodes.
 
 On node 1 run `sudo mysql_secure_installation`
 
+# HAProxy config for both nodes
+```
+frontend mysql_cluster_frontend
+    bind *:3306
+    mode tcp
+    option tcplog
+    default_backend galera_cluster_backend
+
+# MySQL Cluster BE configuration
+backend galera_cluster_backend
+    mode tcp
+    option tcpka
+    balance leastconn
+    server u1-sam 10.0.5.201:3306  check weight 1
+    server u2-sam 10.0.5.202:3306  check weight 1
+    server u3-sam 10.0.5.203:3306  check weight 1
+```
+
