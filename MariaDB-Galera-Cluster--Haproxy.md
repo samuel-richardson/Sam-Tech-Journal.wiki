@@ -4,6 +4,7 @@
 sudo apt update
 sudo apt -y install mariadb-server mariadb-client
 sudo systemctl start mariadb
+sudo mysql_secure_installation #Make sure to set the same root password and allow root remote.
 ```
 ## Setup GaleraDB on node u1
 `sudo vim /etc/mysql/mariadb.cnf`
@@ -81,8 +82,6 @@ Check cluster size with
 `mysql -u root -p -e "show status like 'wsrep_cluster_size'"`
 
 Start mariadb on other 2 nodes and check cluuster size to see new nodes.
-
-On node 1 run `sudo mysql_secure_installation`
 
 # HAProxy config for both nodes
 ```
