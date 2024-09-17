@@ -72,7 +72,7 @@ On all three ndoes stop mariadb
 `sudo systemctl stop mariadb`
 
 On *node 1*
-`galera_new_cluster`
+`sudo galera_new_cluster`
 
 Check if Galera is running with
 `mysql -u root -p -e "show status like 'wsrep_%'"`
