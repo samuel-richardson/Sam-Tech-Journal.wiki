@@ -30,3 +30,56 @@ wsrep_sst_method=rsync
 wsrep_node_address="10.0.5.201" 
 wsrep_node_name="galera-db-01"
 ```
+## Setup GaleraDB on node 2
+make GaleraDB config
+`sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
+add this config
+```
+[mysqld] 
+bind-address=0.0.0.0 
+default_storage_engine=InnoDB 
+binlog_format=row 
+innodb_autoinc_lock_mode=2  
+# Galera cluster configuration 
+wsrep_on=ON 
+wsrep_provider=/usr/lib/galera/libgalera_smm.so 
+wsrep_cluster_address="gcomm://10.0.5.201,10.0.5.202,10.0.5.203" 
+wsrep_cluster_name="mariadb-galera-cluster" 
+wsrep_sst_method=rsync  
+# Cluster node configuration 
+wsrep_node_address="10.0.5.202" 
+wsrep_node_name="galera-db-02"
+```
+## Setup GaleraDB on node 3
+make GaleraDB config
+`sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
+add this config
+```
+[mysqld] 
+bind-address=0.0.0.0 
+default_storage_engine=InnoDB 
+binlog_format=row 
+innodb_autoinc_lock_mode=2  
+# Galera cluster configuration 
+wsrep_on=ON 
+wsrep_provider=/usr/lib/galera/libgalera_smm.so 
+wsrep_cluster_address="gcomm://10.0.5.201,10.0.5.202,10.0.5.203" 
+wsrep_cluster_name="mariadb-galera-cluster" 
+wsrep_sst_method=rsync  
+# Cluster node configuration 
+wsrep_node_address="10.0.5.203" 
+wsrep_node_name="galera-db-03"
+```
+## Initalize GaleraDB
+On all three ndoes stop mariadb
+`sudo systemctl stop mariadb`
+On *node 1*
+`galera_new_cluster`
+Check if Galera is running with
+`mysql -u root -p -e "show status like 'wsrep_%'"`
+Check cluster size with
+`mysql -u root -p -e "show status like 'wsrep_cluster_size'"`
+Start mariadb on other 2 nodes
+And check cluuster size to see new nodes.
+On node 1 run `sudo mysql_secure_installation`
+
