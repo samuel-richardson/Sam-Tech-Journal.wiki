@@ -12,7 +12,7 @@ make GaleraDB config
 `sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
 add this config
 ```
-[mysqld] 
+[galera] 
 bind-address=0.0.0.0 
 default_storage_engine=InnoDB 
 binlog_format=row 
@@ -32,7 +32,7 @@ make GaleraDB config
 `sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
 add this config
 ```
-[mysqld] 
+[galera] 
 bind-address=0.0.0.0 
 default_storage_engine=InnoDB 
 binlog_format=row 
@@ -52,7 +52,7 @@ make GaleraDB config
 `sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
 add this config
 ```
-[mysqld] 
+[galera] 
 bind-address=0.0.0.0 
 default_storage_engine=InnoDB 
 binlog_format=row 
