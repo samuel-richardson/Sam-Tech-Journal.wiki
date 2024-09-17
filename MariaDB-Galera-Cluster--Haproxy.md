@@ -83,6 +83,10 @@ Check cluster size with
 
 Start mariadb on other 2 nodes and check cluuster size to see new nodes.
 
+## Allow remote access
+This gives root privileges to the root user remote at 10.0.6.x
+`GRANT ALL PRIVILEGES ON *.* TO 'root'@'10.0.6.%' IDENTIFIED BY 'my-new-password' WITH GRANT OPTION;`
+
 # HAProxy config for both nodes
 ```
 frontend mysql_cluster_frontend
