@@ -73,13 +73,17 @@ wsrep_node_name="galera-db-03"
 ## Initalize GaleraDB
 On all three ndoes stop mariadb
 `sudo systemctl stop mariadb`
+
 On *node 1*
 `galera_new_cluster`
+
 Check if Galera is running with
 `mysql -u root -p -e "show status like 'wsrep_%'"`
+
 Check cluster size with
 `mysql -u root -p -e "show status like 'wsrep_cluster_size'"`
-Start mariadb on other 2 nodes
-And check cluuster size to see new nodes.
+
+Start mariadb on other 2 nodes and check cluuster size to see new nodes.
+
 On node 1 run `sudo mysql_secure_installation`
 
