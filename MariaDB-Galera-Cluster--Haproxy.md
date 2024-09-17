@@ -22,7 +22,8 @@ binlog_format=row
 innodb_autoinc_lock_mode=2  
 # Galera cluster configuration 
 wsrep_on=ON 
-wsrep_provider=/usr/lib/galera/libgalera_smm.so wsrep_cluster_address="gcomm://10.0.5.201,10.0.5.202,10.0.5.203" 
+wsrep_provider=/usr/lib/galera/libgalera_smm.so 
+wsrep_cluster_address="gcomm://10.0.5.201,10.0.5.202,10.0.5.203" 
 wsrep_cluster_name="mariadb-galera-cluster" 
 wsrep_sst_method=rsync  
 # Cluster node configuration 
