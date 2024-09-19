@@ -12,3 +12,5 @@ $output = shell_exec('id');
 echo "<pre>$output</pre>";
 ?>
 ```
+## PHP Servers
+* `PHP -S <ip> -C <php.ini>` Providing an ini file is optional but can be used to create a vulnerable php application.
