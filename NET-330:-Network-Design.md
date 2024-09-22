@@ -1,2 +1,2 @@
 # Network Design
-[[Cisco CLI]]
+[[Cisco IOS | Cisco CLI]]
