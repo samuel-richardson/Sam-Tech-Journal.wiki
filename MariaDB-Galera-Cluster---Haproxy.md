@@ -6,7 +6,7 @@ sudo systemctl start mariadb
 sudo mysql_secure_installation # Make sure to use the same password, and allow remote root connections.
 sudo systemctl stop mariadb
 ```
-## On Each node create the rspective galera conf
+## On Each node create the respective galera conf
 `sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
 ```
 [galera]
@@ -95,6 +95,25 @@ define( 'DB_CHARSET', 'utf8' );
 /** The database collate type. Don't change this if in doubt. */
 define( 'DB_COLLATE', '' );
 ```
+## Configure httpd to use wordpress.
+Add the following to /etc/httpd/conf.d/wordpress.conf.
+```
+<VirtualHost *:80>
+ServerName 10.0.6.10
+ServerAdmin root@localhost
+DocumentRoot /var/www/html/wordpress
+
+<Directory "/var/www/html/wordpress">
+Options Indexes FollowSymLinks
+AllowOverride all
+Require all granted
+</Directory>
+
+ErrorLog /var/log/httpd/wordpress_error.log
+CustomLog /var/log/httpd/wordpress_access.log common
+</VirtualHost>
+```
+
 ## Configure wordpress with selinux
 ```
 sudo semanage fcontext -a -t httpd_sys_rw_content_t "/var/www/html/wordpress(/.*)?"
