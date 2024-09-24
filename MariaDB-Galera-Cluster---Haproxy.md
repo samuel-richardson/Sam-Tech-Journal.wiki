@@ -24,6 +24,13 @@ wsrep_sst_method=rsync
 wsrep_node_address="10.0.5.201" # Change this to the nodes ip
 wsrep_node_name="galera-db-01" # Change this for the node. Can not have the same name.
 ```
+
+## Start the Galera Cluster
+* On the first node while the others are off. `sudo galera_new_cluster`
+* Check the cluster size with. `sudo mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
+* Start the mariadb on the other two nodes. `sudo systemctl start mariadb` and check if the cluster size grew.
+* Once don use `sudo mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_local_state_comment'"` to check the cluster sync.
+
 ## Refrences
 https://www.tecmint.com/install-wordpress-on-rocky-linux/
 
