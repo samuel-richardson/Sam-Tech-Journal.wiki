@@ -106,7 +106,7 @@ define( 'DB_CHARSET', 'utf8' );
 define( 'DB_COLLATE', '' );
 ```
 ## Configure httpd to use wordpress.
-Add the following to /etc/httpd/conf.d/wordpress.conf. And restart httpd.
+Add the following to `/etc/httpd/conf.d/wordpress.conf` and restart httpd.
 ```
 <VirtualHost *:80>
 ServerName 10.0.6.10
