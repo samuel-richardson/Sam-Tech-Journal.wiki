@@ -60,15 +60,15 @@ https://www.linode.com/docs/guides/how-to-set-up-mariadb-galera-clusters-on-ubun
 
 # Install Wordpress on web nodes(2).
 
-## create wordpress db and users.
+## Create wordpress db and users.
 ```
 sudo mysql -u root -p
-CREATE DATABASE wordpress DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;
-GRANT ALL ON wordpress.* TO 'wordpressuser'@'10.0.6.%' IDENTIFIED BY 'password';
+CREATE DATABASE wordpress_db DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+GRANT ALL ON wordpress.* TO 'wordpress_user'@'10.0.6.%' IDENTIFIED BY 'password';
 FLUSH PRIVILEGES;
 exit
 ```
-## wordpress web install
+## Wordpress web install
 Do one node at a time.
 
 Install updated php and required packages.
