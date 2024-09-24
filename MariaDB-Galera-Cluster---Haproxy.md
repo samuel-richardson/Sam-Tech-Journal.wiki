@@ -34,9 +34,10 @@ wsrep_node_name="galera-db-01" # Change this for the node. Can not have the same
 ## Check High Availability
 * Add and remove databases checking each time on each node to ensure the database is removed or present on each nodes even while taking one or more up and down.
 
-## Refrences
+## Refrence
 https://www.tecmint.com/install-wordpress-on-rocky-linux/
 
+## Refrence
 https://www.linode.com/docs/guides/how-to-set-up-mariadb-galera-clusters-on-ubuntu-2204/
 ```
 sudo dnf install epel-release -y
