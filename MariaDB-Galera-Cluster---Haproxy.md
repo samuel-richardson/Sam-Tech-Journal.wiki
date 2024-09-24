@@ -7,6 +7,7 @@ sudo dnf install php-gd php-soap php-intl php-mysqlnd php-pdo php-pecl-zip php-f
 sudo systemctl restart httpd
 ```
 ```
+wget https://wordpress.org/latest.tar.gz -O wordpress.tar.gz
 sudo cp -R wordpress /var/www/html/
 sudo chown -R apache:apache /var/www/html/wordpress
 sudo chmod -R 775 /var/www/html/wordpress
