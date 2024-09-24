@@ -6,7 +6,24 @@ sudo systemctl start mariadb
 sudo mysql_secure_installation # Make sure to use the same password, and allow remote root connections.
 sudo systemctl stop mariadb
 ```
-
+## On Each node create the rspective galera conf
+`sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
+```
+[galera]
+bind-address=0.0.0.0
+default_storage_engine=InnoDB
+binlog_format=row
+innodb_autoinc_lock_mode=2
+# Galera cluster configuration
+wsrep_on=ON
+wsrep_provider=/usr/lib/galera/libgalera_smm.so
+wsrep_cluster_address="gcomm://10.0.5.201,10.0.5.202,10.0.5.203"
+wsrep_cluster_name="mariadb-galera-cluster"
+wsrep_sst_method=rsync
+# Cluster node configuration
+wsrep_node_address="10.0.5.201" # Change this to the nodes ip
+wsrep_node_name="galera-db-01" # Change this for the node. Can not have the same name.
+```
 ## Refrences
 https://www.tecmint.com/install-wordpress-on-rocky-linux/
 
