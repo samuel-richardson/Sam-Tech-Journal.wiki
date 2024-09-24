@@ -68,7 +68,7 @@ sudo dnf module reset php
 sudo dnf module install php:8.2 -y
 sudo dnf install php-gd php-soap php-intl php-mysqlnd php-pdo php-pecl-zip php-fpm php-opcache php-curl php-zip php-xmlrpc wget
 ```
-
+Install wordpress files to directory.
 ```
 wget https://wordpress.org/latest.tar.gz -O wordpress.tar.gz
 tar -xvf wordpress.tar.gz
