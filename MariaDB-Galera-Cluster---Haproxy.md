@@ -1,6 +1,7 @@
 
 ## Refrences
 https://www.tecmint.com/install-wordpress-on-rocky-linux/
+
 https://www.linode.com/docs/guides/how-to-set-up-mariadb-galera-clusters-on-ubuntu-2204/
 ```
 sudo dnf install epel-release -y
