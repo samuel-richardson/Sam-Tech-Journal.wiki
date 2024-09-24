@@ -121,6 +121,8 @@ sudo semanage fcontext -a -t httpd_sys_rw_content_t "/var/www/html/wordpress(/.*
 sudo setsebool -P httpd_can_network_connect=1
 sudo restorecon -Rv /var/www/html/wordpress
 ```
+## Access The wordpress website.
+*Access wordpress from the HA front end*
 
 ## Refrence
 https://www.tecmint.com/install-wordpress-on-rocky-linux/
