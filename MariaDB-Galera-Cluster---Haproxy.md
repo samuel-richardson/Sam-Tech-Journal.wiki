@@ -64,7 +64,7 @@ https://www.linode.com/docs/guides/how-to-set-up-mariadb-galera-clusters-on-ubun
 ```
 sudo mysql -u root -p
 CREATE DATABASE wordpress DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;
-GRANT ALL ON wordpress.* TO 'wordpressuser'@'10.0.6.$' IDENTIFIED BY 'password';
+GRANT ALL ON wordpress.* TO 'wordpressuser'@'10.0.6.%' IDENTIFIED BY 'password';
 FLUSH PRIVILEGES;
 exit
 ```
