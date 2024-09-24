@@ -115,6 +115,7 @@ CustomLog /var/log/httpd/wordpress_access.log common
 ```
 
 ## Configure wordpress with selinux
+If any changes or new files are created this may need to be done again.
 ```
 sudo semanage fcontext -a -t httpd_sys_rw_content_t "/var/www/html/wordpress(/.*)?"
 sudo setsebool -P httpd_can_network_connect=1
