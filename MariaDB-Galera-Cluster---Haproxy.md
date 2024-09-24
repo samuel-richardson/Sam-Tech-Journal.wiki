@@ -95,17 +95,17 @@ define( 'DB_CHARSET', 'utf8' );
 /** The database collate type. Don't change this if in doubt. */
 define( 'DB_COLLATE', '' );
 ```
-## Refrence
-https://www.tecmint.com/install-wordpress-on-rocky-linux/
-
-### If having issues with DB check connection with below.
-```
+## Configure wordpress with selinux
 ```
 sudo semanage fcontext -a -t httpd_sys_rw_content_t "/var/www/html/wordpress(/.*)?"
 sudo setsebool -P httpd_can_network_connect=1
 sudo restorecon -Rv /var/www/html/wordpress
 ```
 
+## Refrence
+https://www.tecmint.com/install-wordpress-on-rocky-linux/
+
+### If having issues with DB check connection with below.
 ```
 curl -sS https://downloads.mariadb.com/MariaDB/mariadb_repo_setup | sudo bash
 sudo dnf install mariadb-client
