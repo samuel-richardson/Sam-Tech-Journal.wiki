@@ -34,17 +34,39 @@ wsrep_node_name="galera-db-01" # Change this for the node. Can not have the same
 ## Check High Availability
 * Add and remove databases checking each time on each node to ensure the database is removed or present on each nodes even while taking one or more up and down.
 
+## Configure with haproxy:
+Add the following to the haproxy config.
+```
+# DB config
+# MySQL Cluster FE configuration
+frontend mysql_cluster_frontend
+    bind *:3306
+    mode tcp
+    option tcplog
+    default_backend galera_cluster_backend
+
+# MySQL Cluster BE configuration
+backend galera_cluster_backend
+    mode tcp
+    option tcpka
+    balance leastconn
+    server u1-sam 10.0.5.201:3306  check weight 1
+    server u2-sam 10.0.5.202:3306  check weight 1
+    server u3-sam 10.0.5.203:3306  check weight 1
+```
+
 ## Refrence
 https://www.tecmint.com/install-wordpress-on-rocky-linux/
 
 ## Refrence
 https://www.linode.com/docs/guides/how-to-set-up-mariadb-galera-clusters-on-ubuntu-2204/
+
+# Install Wordpress on both nodes.
 ```
 sudo dnf install epel-release -y
 sudo dnf module reset php
 sudo dnf module install php:8.2 -y
 sudo dnf install php-gd php-soap php-intl php-mysqlnd php-pdo php-pecl-zip php-fpm php-opcache php-curl php-zip php-xmlrpc wget
-sudo systemctl restart httpd
 ```
 ```
 wget https://wordpress.org/latest.tar.gz -O wordpress.tar.gz
