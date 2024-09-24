@@ -10,6 +10,6 @@ sudo setsebool -P httpd_can_network_connect=1
 sudo dnf install epel-release -y
 sudo dnf module reset php
 sudo dnf module install php:8.2 -y
-sudo dnf install php-fpm php-curl php-gd php-intl php-mbstring php-soap php-xml php-zip php-mysqli -y
+sudo dnf install php-gd php-soap php-intl php-mysqlnd php-pdo php-pecl-zip php-fpm php-opcache php-curl php-zip php-xmlrpc wget
 sudo systemctl restart httpd
 ```
