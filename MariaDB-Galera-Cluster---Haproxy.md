@@ -76,7 +76,7 @@ sudo cp -R wordpress /var/www/html/
 sudo chown -R apache:apache /var/www/html/wordpress
 sudo chmod -R 775 /var/www/html/wordpress
 ```
-
+Copy the sample wp-config to wp-config.php and update the databases fields below with the following according to DB config.
 ```
 define( 'DB_NAME', 'wordpress_db' );
 
