@@ -31,6 +31,9 @@ wsrep_node_name="galera-db-01" # Change this for the node. Can not have the same
 * Start the mariadb on the other two nodes. `sudo systemctl start mariadb` and check if the cluster size grew.
 * Once don use `sudo mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_local_state_comment'"` to check the cluster sync.
 
+## Check High Availability
+* Add and remove databases checking each time on each node to ensure the database is removed or present on each nodes even while taking one or more up and down.
+
 ## Refrences
 https://www.tecmint.com/install-wordpress-on-rocky-linux/
 
