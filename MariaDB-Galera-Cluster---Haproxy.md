@@ -1,7 +1,7 @@
 # Configure MariaDB with Galera(3 nodes)
 ## On All nodes
 ```
-sudo apt install mariadb mariadb
+sudo apt install mariadb
 sudo systemctl start mariadb
 sudo mysql_secure_installation # Make sure to use the same password, and allow remote root connections.
 sudo systemctl stop mariadb
