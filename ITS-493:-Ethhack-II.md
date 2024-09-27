@@ -8,3 +8,4 @@
 
 ## Targets
 [[Bifur]]
+[[boromir]]
