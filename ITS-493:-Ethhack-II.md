@@ -7,5 +7,5 @@
 * [[Port Forwarding and Tunneling]]
 
 ## Targets
-[[Bifur]]
-[[boromir]]
+* [[Bifur]]
+* [[boromir]]
