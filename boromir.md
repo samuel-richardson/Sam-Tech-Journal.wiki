@@ -10,6 +10,10 @@
 * Port scan of boromir.
 ![{46E55993-962D-49D4-8BA5-390C0572F107}](https://github.com/user-attachments/assets/6d5e1eab-197c-4263-a561-59500e4b2efe)
 
+```
+boromir:$apr1$/dPEVRIP$33jd0o1KAzXVVJaSPDwCV/
+```
+
 
 
 
