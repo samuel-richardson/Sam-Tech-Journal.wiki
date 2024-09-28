@@ -4,6 +4,23 @@
 * `conf t` to enter configuration mode.
 * `copy running-config startup-config` or `copy run start` to save config.
 
+## Reseting MLS
+1. As the switch boots press and hold the power button for 15secds which should show the below text.
+```
+The system has been interrupted prior to initializing the
+flash filesystem.  The following commands will initialize
+the flash filesystem, and finish loading the operating
+system software:
+flash_init
+load_helper
+boot
+switch:
+```
+2. `flash_init` to enter flash system.
+3. Delete the config `del flash:config.text` `del flash:vlan.dat` these may have slightly different names.
+4. Type `boot` to start and `N` to decline the the wizard.
+
+
 ## Configure interfaces
 * `ip routing` enable routing on layer 3 switch.
 
