@@ -13,6 +13,9 @@
 ```
 boromir:$apr1$/dPEVRIP$33jd0o1KAzXVVJaSPDwCV/
 ```
+cracked with hashcat
+![image](https://github.com/user-attachments/assets/ecc77a15-34fa-465f-b0c6-1391e50fe4f1)
+
 
 
 
