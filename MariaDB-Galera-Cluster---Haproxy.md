@@ -7,7 +7,8 @@ sudo mysql_secure_installation # Make sure to use the same password, and allow r
 sudo systemctl stop mariadb
 ```
 ## On Each node create the respective galera conf
-`sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
+* May need to change the bind address in server.cnf to 0.0.0.0
+* `sudo vim /etc/mysql/mariadb.conf.d/galera.cnf`
 ```
 [galera]
 bind-address=0.0.0.0
