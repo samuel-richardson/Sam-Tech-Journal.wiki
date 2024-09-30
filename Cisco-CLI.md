@@ -77,5 +77,20 @@ R0(config-if)#bandwidth 64
 R0(config-if)#no shutdown
 R0(config-if)#exit
 ```
+## PAT(NAT)
+* define inside nat 
+```
+R1(config)#interface fastEthernet 0/0
+R1(config-if)#ip nat inside
+```
+* define outside nat
+```
+R1(config)#interface serial 0/0/0
+R1(config-if)#ip nat outside
+```
+* Create static rule
+```
+R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
+```
 
 
