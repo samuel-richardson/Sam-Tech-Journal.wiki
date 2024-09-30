@@ -67,4 +67,15 @@ ip helper-address 192.168.1.100
 ip route 30.0.0.0 255.0.0.0 20.0.0.1
 ```
 
+## Serial ports
+* May need additional settings.
+```
+R0(config)#interface serial 0/0/0
+R0(config-if)#ip address 20.0.0.1 255.0.0.0
+R0(config-if)#clock rate 64000
+R0(config-if)#bandwidth 64
+R0(config-if)#no shutdown
+R0(config-if)#exit
+```
+
 
