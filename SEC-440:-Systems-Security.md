@@ -28,3 +28,5 @@
 ### vyos
 * [vyos1](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/vyos-configs/vyos1-9-16)
 * [vyos2](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/vyos-configs/vyos2-9-16)
+## Redundancy Reflection
+[[Availability and Redundancy Security Reflection]]
