@@ -62,4 +62,9 @@ int fa 0/x
 ip helper-address 192.168.1.100
 ```
 
+## Static Route
+```
+ip route 30.0.0.0 255.0.0.0 20.0.0.1
+```
+
 
