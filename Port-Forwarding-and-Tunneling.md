@@ -1,3 +1,3 @@
 # Tunneling
-* port forward local port to remote host via ssh `ssh -o StrictHostKeyChecking -T -R 8800:localhost:8899 trash@10.0.17.164 -i trash` this command is run on in between machine.
-* tunnel a local port on attacker machine to remote port via ssh `ssh -N -L 0.0.0.0:8800:10.0.17.200:8899 samuel.richardson@cyber.local@10.0.17.200`
+* port forward local port to remote host via ssh `ssh -o StrictHostKeyChecking -T -R 8800:localhost:8899 trash@10.0.17.164 -i trash` this command is run on in between machine. This makes port 8899 available on the attacker machine being shhd into on port 8800.
+* Tunnel a local port on the attacker machine to a remote port via ssh `ssh -N -L 0.0.0.0:8800:10.0.17.200:8899 samuel.richardson@cyber.local@10.0.17.200`. For example, this makes 8800 on the attacker machine tunneled through ssh to 10.0.17.200:8899.
