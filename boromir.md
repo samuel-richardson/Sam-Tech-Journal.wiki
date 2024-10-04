@@ -1,4 +1,11 @@
-# boromir.shire.org
+# boromir
+| IP Address | Network |
+-------------------------
+| 10.0.6.51 | 10.0.6.0/24|
+
+## Target Overview
+
+
 ## Gaining access through fw-rivendell
 
 * The password to elrond was found in the exploitation of fw-rivendell.
