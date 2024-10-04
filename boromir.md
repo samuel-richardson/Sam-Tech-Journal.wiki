@@ -32,16 +32,13 @@
 ```
 boromir:$apr1$/dPEVRIP$33jd0o1KAzXVVJaSPDwCV/
 ```
-cracked with hashcat
-
+* Cracked with found password hashcat.
 ![image](https://github.com/user-attachments/assets/ecc77a15-34fa-465f-b0c6-1391e50fe4f1)
 
-user flag
-
+* User flag
 ![image](https://github.com/user-attachments/assets/00478a45-8f35-4fab-b5ab-3887851143d1)
 
-root flag
-
+* root flag
 ![image](https://github.com/user-attachments/assets/e8bb1527-3505-4939-bf65-6b8774938b23)
 
 
