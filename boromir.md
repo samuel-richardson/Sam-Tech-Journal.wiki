@@ -26,8 +26,8 @@
 * Invocation of nc listener on elrond and receiving the reverse shell.
 ![{1371A7F5-550A-46DE-A989-4C793C923265}](https://github.com/user-attachments/assets/63ab2f6d-7e74-49ac-b766-85a62fcc42de)
 
-
-
+* File containing hashed password.
+![{4E5FC5BB-D920-431F-8FBB-0420249DB09C}](https://github.com/user-attachments/assets/55e45ffd-011a-412a-b18a-31b19d6f16f8)
 
 ```
 boromir:$apr1$/dPEVRIP$33jd0o1KAzXVVJaSPDwCV/
