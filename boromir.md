@@ -1,11 +1,20 @@
 # boromir.shire.org
 ## Gaining access through fw-rivendell
 
+* The password to elrond was found in the exploitation of fw-rivendell.
 ![{8A83DC0D-8ADE-4D54-B44C-6644255C36D2}](https://github.com/user-attachments/assets/c5780b5a-9ebd-4b40-9174-95ef5afb5e3e)
+
+* An simple cronjob elevation allows root on fw-rivendell.
+
+![{F77AC30F-F836-431E-AC43-F2332757DA58}](https://github.com/user-attachments/assets/d295de54-d13d-4cb0-8a9f-c015724f3f4a)
+
+![{BB28C2F0-24AE-48F4-AFF5-A6BE7617461D}](https://github.com/user-attachments/assets/847c4e95-9407-441e-9a09-21e6c16bd123)
+
+
 
 ## Recon
 
-* Looking for IPs on the network
+* Looking for IPs on the network.
 
 ![{EDDD287A-8E9D-4FFA-BCE0-DD76949477DC}](https://github.com/user-attachments/assets/253a300e-af82-4884-8314-d5422d04cd6e)
 
