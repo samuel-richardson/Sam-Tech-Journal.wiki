@@ -20,6 +20,13 @@
 * Exploit used to gain a reverse shell to boromir.
 ![{72E1B4A8-A84E-4D57-9084-2200B3545051}](https://github.com/user-attachments/assets/b60801d2-b221-466f-b1ac-9d3b45224e95)
 
+* Running of script.
+![{F05807DC-D91C-4748-A621-1A89431D7EAB}](https://github.com/user-attachments/assets/09af6324-5e24-4380-96d1-0099ceeeba80)
+
+* Invocation of nc listener on elrond and receiving the reverse shell.
+![{1371A7F5-550A-46DE-A989-4C793C923265}](https://github.com/user-attachments/assets/63ab2f6d-7e74-49ac-b766-85a62fcc42de)
+
+
 
 
 ```
