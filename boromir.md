@@ -1,8 +1,8 @@
 # boromir
 
-| IP Address | Network |
-| -----------|---------|
-| 10.0.6.51 | 10.0.6.0/24|
+| IP Address | Network | Ports |
+| -----------|---------| ------ |
+| 10.0.6.51 | 10.0.6.0/24| tcp: 80, 22|
 
 ## Target Overview
 
