@@ -14,6 +14,12 @@ Critical: 9.8
 ### Remediation
 The suggested remediation is to update websvn to a stable and patched version greater than 2.6.0 but ideally the latest release.
 
+## Privilege escalation via poor password practices.
+### Explanation
+The apache authentication password hash was found and easily cracked due to the MD5 format. This password was shared not only by the boromir user but also the root user.
+### Severity
+High:  
+
 
 ## Gaining access through fw-rivendell
 
