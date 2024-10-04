@@ -1,44 +1,56 @@
 # boromir.shire.org
 ## Gaining access through fw-rivendell
+
 ![{8A83DC0D-8ADE-4D54-B44C-6644255C36D2}](https://github.com/user-attachments/assets/c5780b5a-9ebd-4b40-9174-95ef5afb5e3e)
 
 ## Recon
 
 * Looking for IPs on the network
+
 ![{EDDD287A-8E9D-4FFA-BCE0-DD76949477DC}](https://github.com/user-attachments/assets/253a300e-af82-4884-8314-d5422d04cd6e)
 
 * Port scan of boromir.
+
 ![{46E55993-962D-49D4-8BA5-390C0572F107}](https://github.com/user-attachments/assets/6d5e1eab-197c-4263-a561-59500e4b2efe)
 ## Exploitation
 
 * Forwarding port 80 in boromir to 8888.
+
 ![{B3CA64D0-C958-432C-A725-651C48F0AF47}](https://github.com/user-attachments/assets/4c178935-f02a-43f0-883d-751b4ca6cc3b)
 
 * websvn 2.6.0 on boromir.
+
 ![{975166B5-17D3-470C-ACD3-2EE813728074}](https://github.com/user-attachments/assets/f56fa1e9-246e-4c8f-a8f7-4eb00a624ec8)
 
 * Exploit used to gain a reverse shell to boromir.
+
 ![{72E1B4A8-A84E-4D57-9084-2200B3545051}](https://github.com/user-attachments/assets/b60801d2-b221-466f-b1ac-9d3b45224e95)
 
 * Running of script.
+
 ![{F05807DC-D91C-4748-A621-1A89431D7EAB}](https://github.com/user-attachments/assets/09af6324-5e24-4380-96d1-0099ceeeba80)
 
 * Invocation of nc listener on elrond and receiving the reverse shell.
+
 ![{1371A7F5-550A-46DE-A989-4C793C923265}](https://github.com/user-attachments/assets/63ab2f6d-7e74-49ac-b766-85a62fcc42de)
 
 * File containing hashed password.
+
 ![{4E5FC5BB-D920-431F-8FBB-0420249DB09C}](https://github.com/user-attachments/assets/55e45ffd-011a-412a-b18a-31b19d6f16f8)
 
 ```
 boromir:$apr1$/dPEVRIP$33jd0o1KAzXVVJaSPDwCV/
 ```
 * Cracked with found password hashcat.
+
 ![image](https://github.com/user-attachments/assets/ecc77a15-34fa-465f-b0c6-1391e50fe4f1)
 
 * User flag
+
 ![image](https://github.com/user-attachments/assets/00478a45-8f35-4fab-b5ab-3887851143d1)
 
 * root flag
+
 ![image](https://github.com/user-attachments/assets/e8bb1527-3505-4939-bf65-6b8774938b23)
 
 
