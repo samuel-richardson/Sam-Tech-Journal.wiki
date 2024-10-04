@@ -11,10 +11,11 @@
 ![{46E55993-962D-49D4-8BA5-390C0572F107}](https://github.com/user-attachments/assets/6d5e1eab-197c-4263-a561-59500e4b2efe)
 ## Exploitation
 
-![{975166B5-17D3-470C-ACD3-2EE813728074}](https://github.com/user-attachments/assets/f56fa1e9-246e-4c8f-a8f7-4eb00a624ec8)
-
+Forwarding port 80 in boromir to 8888.
 ![{B3CA64D0-C958-432C-A725-651C48F0AF47}](https://github.com/user-attachments/assets/4c178935-f02a-43f0-883d-751b4ca6cc3b)
 
+websvn 2.6.0 on boromir.
+![{975166B5-17D3-470C-ACD3-2EE813728074}](https://github.com/user-attachments/assets/f56fa1e9-246e-4c8f-a8f7-4eb00a624ec8)
 
 ![{72E1B4A8-A84E-4D57-9084-2200B3545051}](https://github.com/user-attachments/assets/b60801d2-b221-466f-b1ac-9d3b45224e95)
 
