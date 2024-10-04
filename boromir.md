@@ -18,8 +18,9 @@ The suggested remediation is to update websvn to a stable and patched version gr
 ### Explanation
 The apache authentication password hash was found and easily cracked due to the MD5 format. This password was shared not only by the boromir user but also the root user.
 ### Severity
-High:  
-
+High
+### Remediation
+The suggested fix is to encrypt any hashed passwords with strong encryption furthermore, Apache users, local users, and root users should not share the same password. Changing these to independent passwords is best practice.
 
 ## Gaining access through fw-rivendell
 
