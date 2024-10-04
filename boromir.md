@@ -6,6 +6,14 @@
 
 ## Target Overview
 
+## Websvn 2.6.0 - Remote Code Execution (Unauthenticated)([CVE](https://nvd.nist.gov/vuln/detail/CVE-2021-32305))([ExploitDB](https://www.exploit-db.com/exploits/50042))
+### Explanation
+websvn < 2.6.0 allows for the execution of shell code using shell metacharacters. This allows for a unauthenticated remote execution of code.
+### Severity
+Critical: 9.8
+### Remediation
+The suggested remediation is to update websvn to a stable and patched version greater than 2.6.0 but ideally the latest release.
+
 
 ## Gaining access through fw-rivendell
 
