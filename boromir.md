@@ -14,15 +14,17 @@
 
 ## Recon
 
-* Looking for IPs on the network.
+* Looking for IPs on the network. 
 
 ![{EDDD287A-8E9D-4FFA-BCE0-DD76949477DC}](https://github.com/user-attachments/assets/253a300e-af82-4884-8314-d5422d04cd6e)
 
-* Port scan of boromir.
+* Port scan of boromir reveals tcp: 80, 20.
 
 ![{46E55993-962D-49D4-8BA5-390C0572F107}](https://github.com/user-attachments/assets/6d5e1eab-197c-4263-a561-59500e4b2efe)
+
 ## Exploitation
 
+### Gaining a foothold
 * Forwarding port 80 in boromir to 8888.
 
 ![{B3CA64D0-C958-432C-A725-651C48F0AF47}](https://github.com/user-attachments/assets/4c178935-f02a-43f0-883d-751b4ca6cc3b)
@@ -43,6 +45,7 @@
 
 ![{1371A7F5-550A-46DE-A989-4C793C923265}](https://github.com/user-attachments/assets/63ab2f6d-7e74-49ac-b766-85a62fcc42de)
 
+### Privilege Escalation
 * File containing hashed password.
 
 ![{4E5FC5BB-D920-431F-8FBB-0420249DB09C}](https://github.com/user-attachments/assets/55e45ffd-011a-412a-b18a-31b19d6f16f8)
@@ -50,7 +53,7 @@
 ```
 boromir:$apr1$/dPEVRIP$33jd0o1KAzXVVJaSPDwCV/
 ```
-* Cracked with found password hashcat.
+* Cracked with found password hashcat. This password was used by both root and boromir.
 
 ![image](https://github.com/user-attachments/assets/ecc77a15-34fa-465f-b0c6-1391e50fe4f1)
 
