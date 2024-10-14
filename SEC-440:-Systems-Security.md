@@ -1,12 +1,4 @@
 # Systems Security
-- [Systems Security](#systems-security)
-  * [Services and Configurations](#services-and-configurations)
-  * [Projects and Labs](#projects-and-labs)
-    + [Project 1](#project-1)
-    + [Project 2](#project-2)
-      - [Haproxy](#haproxy)
-      - [Keepalived](#keepalived)
-      - [vyos](#vyos)
 # Services and Configurations
 * [[vyos]]
 * [[SSH MFA]]
@@ -14,6 +6,7 @@
 * [[Keepalived]]
 * [[MariaDB Galera Cluster + Haproxy]]
 * [[Windows Admin Center]]
+* [[WAC]]
 # Projects and Labs
 ## Project 1
 * [vyos01](https://github.com/samuel-richardson/Sam-Tech-Journal/blob/main/SEC-440/vyos-configs/vyos01-9-9)
