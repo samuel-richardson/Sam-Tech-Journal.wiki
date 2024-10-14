@@ -7,3 +7,8 @@ Install extensions such as Active Directory and DNS.
 
 ![image](https://github.com/user-attachments/assets/49036865-9d4d-4e54-90ff-056cb5bb856b)
 
+
+GPO 
+![image](https://github.com/user-attachments/assets/09b21e59-a275-4c99-bfae-8981bea7e014)
+
+
