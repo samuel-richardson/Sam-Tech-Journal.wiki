@@ -1,8 +1,10 @@
+## Install WAC
+* Run `Invoke-WebRequest -Uri https://go.microsoft.com/fwlink/p/?linkid=2194936 -UserBasicParsing -outfile windowsAdminCenter.msi` to downlod the installer.
+* Run the MSI file to install Windows Admin Center.
+* Run through the setup wizard, and it should be installed.
 
 Install extensions such as Active Directory and DNS.
 ![image](https://github.com/user-attachments/assets/204301dc-964d-45ec-b5fc-ad99d1adc129)
-
-
 
 ## GPO 
 Allow Remote Management
@@ -11,7 +13,7 @@ Allow Remote Management
 Configure WINRM service to start
 ![image](https://github.com/user-attachments/assets/db28cc7f-0833-4ba4-97de-744f5d788044)
 
-### Configure the firewall to allow winrm.
+### Configure the firewall to allow Winrm in the GPO.
 ![image](https://github.com/user-attachments/assets/a09f2f59-194b-4b6b-ae95-39b79111528f)
 
 ![image](https://github.com/user-attachments/assets/251b8cf7-2734-44f0-990e-355126054b76)
