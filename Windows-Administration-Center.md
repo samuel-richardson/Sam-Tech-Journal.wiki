@@ -4,11 +4,14 @@ Install extensions such as Active Directory and DNS.
 
 
 
-GPO 
+## GPO 
+Allow Remote Management
 ![image](https://github.com/user-attachments/assets/09b21e59-a275-4c99-bfae-8981bea7e014)
 
+Configure WINRM service to start
 ![image](https://github.com/user-attachments/assets/db28cc7f-0833-4ba4-97de-744f5d788044)
 
+### Configure the firewall to allow winrm.
 ![image](https://github.com/user-attachments/assets/a09f2f59-194b-4b6b-ae95-39b79111528f)
 
 ![image](https://github.com/user-attachments/assets/251b8cf7-2734-44f0-990e-355126054b76)
