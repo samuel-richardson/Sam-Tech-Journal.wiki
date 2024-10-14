@@ -3,12 +3,23 @@ Install extensions such as Active Directory and DNS.
 ![image](https://github.com/user-attachments/assets/204301dc-964d-45ec-b5fc-ad99d1adc129)
 
 
-![image](https://github.com/user-attachments/assets/def86d35-3f50-4f26-b81f-3495abf6f05e)
-
-![image](https://github.com/user-attachments/assets/49036865-9d4d-4e54-90ff-056cb5bb856b)
-
 
 GPO 
 ![image](https://github.com/user-attachments/assets/09b21e59-a275-4c99-bfae-8981bea7e014)
+
+![image](https://github.com/user-attachments/assets/db28cc7f-0833-4ba4-97de-744f5d788044)
+
+![image](https://github.com/user-attachments/assets/a09f2f59-194b-4b6b-ae95-39b79111528f)
+
+![image](https://github.com/user-attachments/assets/251b8cf7-2734-44f0-990e-355126054b76)
+
+![image](https://github.com/user-attachments/assets/9e69699f-e3dd-4723-b39c-58f775453a90)
+
+![image](https://github.com/user-attachments/assets/f93c6037-8e1c-4e04-a2e7-b6ff5c77cef9)
+
+![image](https://github.com/user-attachments/assets/520c7f93-74e0-497f-8703-ef8f2725afa9)
+
+
+
 
 
