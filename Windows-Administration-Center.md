@@ -3,14 +3,14 @@
 * Run the MSI file to install Windows Admin Center.
 * Run through the setup wizard, and it should be installed.
 
-Install extensions such as Active Directory and DNS.
+* Install extensions such as Active Directory and DNS.
 ![image](https://github.com/user-attachments/assets/204301dc-964d-45ec-b5fc-ad99d1adc129)
 
 ## GPO 
-Allow Remote Management
+* Allow Remote Management
 ![image](https://github.com/user-attachments/assets/09b21e59-a275-4c99-bfae-8981bea7e014)
 
-Configure WINRM service to start
+* Configure WINRM service to start
 ![image](https://github.com/user-attachments/assets/db28cc7f-0833-4ba4-97de-744f5d788044)
 
 ### Configure the firewall to allow Winrm in the GPO.
