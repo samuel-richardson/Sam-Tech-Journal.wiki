@@ -11,5 +11,10 @@ https://medium.com/@josephalan17201972/annie-tryhackme-write-up-da70d598c7c4
 
 ![image](https://github.com/user-attachments/assets/46395728-e1af-46bb-ba97-eff802d831da)
 
+https://github.com/g1vi/CVE-2023-2640-CVE-2023-32629/blob/main/exploit.sh
+
+![{657E736C-51AA-4303-ABA1-BE9FF64811F8}](https://github.com/user-attachments/assets/128682b3-fe93-4413-9509-f08457c2dab3)
+
+
 
 
