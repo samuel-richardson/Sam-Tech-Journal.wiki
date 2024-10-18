@@ -27,7 +27,7 @@ To fix this vulnerability the system should be updated to a greater version in w
 
 ![{A568B32B-8907-4B0B-8902-B41790F06C9B}](https://github.com/user-attachments/assets/39f0c00e-16a5-4721-8e62-0690382b77bc)
 
-## Buffer Overflow
+### Foothold
 * Generating a payload to use in the AnyDesk exploit referenced above.
 
 ![image](https://github.com/user-attachments/assets/40cba81a-4cf6-4ea2-a961-031c3b7b2905)
@@ -39,6 +39,8 @@ To fix this vulnerability the system should be updated to a greater version in w
 * With remote access the user flag was found.
 
 ![image](https://github.com/user-attachments/assets/46395728-e1af-46bb-ba97-eff802d831da)
+
+### Privilege Escalation
 
 * Running the privilege escalation exploit access to a root shell was gained.
 
