@@ -4,8 +4,6 @@
 
 ![{A568B32B-8907-4B0B-8902-B41790F06C9B}](https://github.com/user-attachments/assets/39f0c00e-16a5-4721-8e62-0690382b77bc)
 
-![{E910A63C-CD38-4909-9904-1DF956231FD9}](https://github.com/user-attachments/assets/43c9dd1a-6b0c-4559-8d7f-3e0057399a60)
-
 https://medium.com/@josephalan17201972/annie-tryhackme-write-up-da70d598c7c4
 
 ## Buffer Overflow
