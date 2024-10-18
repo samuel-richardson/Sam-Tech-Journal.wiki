@@ -9,6 +9,8 @@ https://medium.com/@josephalan17201972/annie-tryhackme-write-up-da70d598c7c4
 ## Buffer Overflow
 ![image](https://github.com/user-attachments/assets/40cba81a-4cf6-4ea2-a961-031c3b7b2905)
 
+https://www.exploit-db.com/exploits/49613
+
 ![image](https://github.com/user-attachments/assets/46395728-e1af-46bb-ba97-eff802d831da)
 
 https://github.com/g1vi/CVE-2023-2640-CVE-2023-32629/blob/main/exploit.sh
