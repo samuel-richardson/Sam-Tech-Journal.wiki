@@ -108,7 +108,7 @@ R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255
 R1(config)#ip nat inside source list 1 pool test overload
 ```
 
-## OSPF
+## [OSPF](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_ospf/configuration/xe-16/iro-xe-16-book/iro-cfg.html#GUID-4AABEB56-2125-488B-B5A4-A5650F3159BB)
 
 ### Enable OSPF for simple area 0
 ```
