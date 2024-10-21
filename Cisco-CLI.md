@@ -108,3 +108,11 @@ R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255
 R1(config)#ip nat inside source list 1 pool test overload
 ```
 
+## OSPF
+
+### Enable OSPF for simple area 0
+```
+router ospf 1 # process-id typically 1
+network 192.168.1.0 0.0.0.255 area 0 # Setup for each directly attached network on the router.
+```
+
