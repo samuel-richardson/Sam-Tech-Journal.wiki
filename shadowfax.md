@@ -36,13 +36,17 @@ To fix this vulnerability the system should be updated to a greater version in w
 
 ![{52284B7D-9FE2-4325-A5B3-E85E21DDC26A}](https://github.com/user-attachments/assets/4b40a650-9448-41f3-a8c9-c06224246f2e)
 
-* With remote access the user flag was found.
+* With remote access, the user flag was found.
 
 ![image](https://github.com/user-attachments/assets/46395728-e1af-46bb-ba97-eff802d831da)
 
 ### Privilege Escalation
+* Looking at the machine version revealed that it was Ubuntu 18.04, which is vulnerable to several exploits, including the one used for privilege escalation.
 
-* Running the privilege escalation exploit access to a root shell was gained.
+![image](https://github.com/user-attachments/assets/09ed410b-fabb-48ac-b5bb-cbcf0ff93b28)
+
+
+* Running the privilege escalation exploit gained access to a root shell.
 
 ![{8C7AC836-8F27-4BE5-90FA-A1EE15891490}](https://github.com/user-attachments/assets/962a508d-d471-4c22-9ea5-09cb5e012480)
 
