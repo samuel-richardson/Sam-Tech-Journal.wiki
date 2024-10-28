@@ -116,3 +116,12 @@ router ospf 1 # process-id typically 1
 network 192.168.1.0 0.0.0.255 area 0 # Setup for each directly attached network on the router.
 ```
 
+## [BGP](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_bgp/configuration/xe-16/irg-xe-16-book/configuring-a-basic-bgp-network.html)
+
+```
+router bgp <AS>
+ neighbor <ip-address-peer> remote-as <as-of-peer>
+ network 10.10.52.0 mask 255.255.255.0
+```
+
+
