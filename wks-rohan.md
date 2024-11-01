@@ -6,4 +6,7 @@ Cracked from shadowfax
 theoden password cracked from shadowfax
 ![image](https://github.com/user-attachments/assets/5b74a739-d961-48b5-a578-5062aacc2a4c)
 
+![image](https://github.com/user-attachments/assets/b5f38fe4-a169-4a09-a7b0-08e9e1fbbdee)
+
+
 
