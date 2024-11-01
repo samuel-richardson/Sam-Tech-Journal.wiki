@@ -8,5 +8,8 @@ theoden password cracked from shadowfax
 
 ![image](https://github.com/user-attachments/assets/b5f38fe4-a169-4a09-a7b0-08e9e1fbbdee)
 
+![image](https://github.com/user-attachments/assets/f5ec84db-8505-4138-aefc-e1e46461d5c8)
+
+
 
 
