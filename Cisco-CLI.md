@@ -116,12 +116,20 @@ router ospf 1 # process-id typically 1
 network 192.168.1.0 0.0.0.255 area 0 # Setup for each directly attached network on the router.
 ```
 
+Distribute default route with OSPF useful for BGP
+```
+ip route 0.0.0.0 0.0.0.0 192.168.1.1
+default-information originate #In ospf conf
+```
+
 ## [BGP](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_bgp/configuration/xe-16/irg-xe-16-book/configuring-a-basic-bgp-network.html)
 
+Simple BGP configuration.
 ```
 router bgp <AS>
- neighbor <ip-address-peer> remote-as <as-of-peer>
- network 10.10.52.0 mask 255.255.255.0
+ neighbor <ip-address-peer> remote-as <as-of-peer> #Do this for each BGP peer 
+ network 10.10.52.0 mask 255.255.255.0 #Do this for all networks part of the routes AS can not share network advertisement with another AS.
+ redistribute ospf 1 #To distribute route from ospf.
 ```
 
 
