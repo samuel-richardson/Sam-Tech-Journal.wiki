@@ -1,4 +1,7 @@
-
+# Target overview
+|Hostname|IP|Ports|
+|--------|--|-----|
+|wks-rohan|10.0.6.205|TCP:22,135,139,445,3389,5040|
 Port scan of 10.0.6.205.
 ![{BE43A08D-35F7-4DBC-A473-DF04A4261C44}](https://github.com/user-attachments/assets/0817e0c0-43bc-42bd-a205-7181a3ee0d4b)
 
