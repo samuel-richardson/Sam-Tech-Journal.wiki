@@ -5,6 +5,7 @@
 * [[PHP]]
 * [[Command Injection]]
 * [[Port Forwarding and Tunneling]]
+* [[Buffer Overflows]]
 
 ## Targets
 * [[Bifur]]
