@@ -132,4 +132,10 @@ router bgp <AS>
  redistribute ospf 1 #To distribute route from ospf.
 ```
 
+##ACL
+```
+access-list <number> permit|deny <source IP> <wildcard mask>
+ip access-group <ACL number> in|out
+```
+
 
