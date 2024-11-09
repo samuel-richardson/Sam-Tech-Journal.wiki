@@ -138,5 +138,18 @@ ip access-list standard <name>
  perit|deny <ip> <*mask>
 ip access-group <ACL number> in|out
 ```
+```
+R2> enable
+R2# configure terminal
+R2(config)# ip access-list extended EXTEND-1
+R2(config-ext-nacl)# deny ip 192.168.10.0 0.0.0.255 host 200.200.200.1
+R2(config-ext-nacl)# permit ip any any
+R2(config-ext-nacl)# exit
+
+R2(config)# interface Serial0/0/0
+R2(config-if)# ip access-group EXTEND-1 out
+R2(config-if)# exit
+```
+
 
 
