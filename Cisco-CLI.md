@@ -151,5 +151,13 @@ R2(config-if)# ip access-group EXTEND-1 out
 R2(config-if)# exit
 ```
 
+## IPv6
+```
+ipv6 general-prefix champ-pre 2620:E4:C000::/64
+int fa0/1
+ ipv6 address 2620:E4:C000::1/64
+ipv6 unicast-routing
+```
+
 
 
