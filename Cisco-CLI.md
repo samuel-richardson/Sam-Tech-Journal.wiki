@@ -155,7 +155,10 @@ R2(config-if)# exit
 ```
 ipv6 general-prefix champ-pre 2620:E4:C000::/64
 int fa0/1
- ipv6 address 2620:E4:C000::1/64
+ ipv6 address 2620:E4:C000::1/64 #Manual
+ ipv6 address 2620:E4:C000::/64 eui-64 # Mac based automatic
+ ipv6 address autoconfig #Auto eui but requires a router with an assigned address in the network.
+ ipv6 rip proccessx enable
 ipv6 unicast-routing
 ```
 
