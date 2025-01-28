@@ -11,6 +11,7 @@
 * [[NET-330: Network Design]]
 * [[SEC-440: Systems Security]]
 * [[ITS-493: Ethhack II]]
+* [[FOR-230: OS forensics]]
 
 
 ***
