@@ -1,1 +1,1 @@
-* [Recycle Bin]
+* [[Recycle Bin]]
